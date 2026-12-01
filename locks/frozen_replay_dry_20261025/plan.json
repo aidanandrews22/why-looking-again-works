@@ -1,0 +1,1198 @@
+{
+  "caps": {
+    "answer_model_calls": 978,
+    "detector_calls": 163
+  },
+  "condition_order": {
+    "vstar:0": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:1": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:100": [
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:101": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:102": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:103": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:104": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:105": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:106": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:107": [
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:108": [
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:109": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:110": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:111": [
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:112": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:113": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:114": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:115": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:116": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:117": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:118": [
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:119": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:120": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:121": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:122": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:123": [
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:124": [
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:125": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:126": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:127": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:128": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:129": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:130": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:131": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:132": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:133": [
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:134": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:135": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:136": [
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:137": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:138": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:139": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:140": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:141": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:142": [
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:143": [
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:144": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:145": [
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:146": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:147": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:148": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:149": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:150": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:151": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:152": [
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:153": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:154": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:155": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:156": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:157": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:158": [
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:159": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:160": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:161": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:162": [
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:163": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:164": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:165": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:166": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:167": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:168": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:169": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:170": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:171": [
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:172": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:173": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:174": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:175": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:176": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:177": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:178": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:179": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:180": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:181": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:182": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:183": [
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:184": [
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:185": [
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:186": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:187": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:188": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:189": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:190": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:30": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:31": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:32": [
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:33": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:34": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:35": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:36": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:37": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:38": [
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:39": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:40": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:41": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:42": [
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:43": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:44": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:45": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:46": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:47": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:48": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:49": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:50": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:51": [
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:52": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:53": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:54": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:55": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:56": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:57": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:58": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:59": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:60": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:61": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:62": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay"
+    ],
+    "vstar:63": [
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:64": [
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:65": [
+      "black_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay"
+    ],
+    "vstar:66": [
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:67": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:68": [
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:69": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:70": [
+      "selected_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:71": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:72": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "full_image_replay"
+    ],
+    "vstar:73": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:74": [
+      "black_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:75": [
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:76": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:77": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:78": [
+      "shifted_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "black_crop_replay"
+    ],
+    "vstar:79": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:80": [
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:81": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:82": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:83": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:84": [
+      "black_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:85": [
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:86": [
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:87": [
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:88": [
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:89": [
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:90": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay",
+      "black_crop_replay"
+    ],
+    "vstar:91": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn"
+    ],
+    "vstar:92": [
+      "full_image_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay"
+    ],
+    "vstar:93": [
+      "full_image_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:94": [
+      "black_crop_replay",
+      "direct_one_turn",
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:95": [
+      "full_image_replay",
+      "selected_crop_replay",
+      "black_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn"
+    ],
+    "vstar:96": [
+      "selected_crop_replay",
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "black_crop_replay",
+      "full_image_replay"
+    ],
+    "vstar:97": [
+      "direct_one_turn",
+      "black_crop_replay",
+      "selected_crop_replay",
+      "full_image_replay",
+      "shifted_crop_replay"
+    ],
+    "vstar:98": [
+      "black_crop_replay",
+      "full_image_replay",
+      "direct_one_turn",
+      "shifted_crop_replay",
+      "selected_crop_replay"
+    ],
+    "vstar:99": [
+      "shifted_crop_replay",
+      "direct_one_turn",
+      "full_image_replay",
+      "black_crop_replay",
+      "selected_crop_replay"
+    ]
+  },
+  "conditions": [
+    "selected_crop_replay",
+    "full_image_replay",
+    "shifted_crop_replay",
+    "black_crop_replay",
+    "direct_one_turn"
+  ],
+  "dataset_revision": "d9ae62c903da0c98336e85c5ee89cd863b04b4da",
+  "max_shift_iou": 0.1,
+  "models": {
+    "agent": "gemma-4-31b-it",
+    "agent_max_tokens": 4096,
+    "detector": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "detector_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+  },
+  "prompts_sha256": {
+    "baseline": "e472d4391ab0b7686ef9181a72dd2108ade6c7a86ad56673733243f86384590b",
+    "single_pass": "eef3dc1abd6860f231b910c19568136fd2dc538b57f5520b022db64cea7bbeff"
+  },
+  "schema": "aidan_vision.frozen_replay_plan.v1",
+  "seeds": {
+    "bootstrap": 20260812,
+    "order": 20260811,
+    "shift": 20260810
+  },
+  "tool_schema": {
+    "function": {
+      "description": "Extract a zoomed-in region of interest from the image.",
+      "name": "extract_roi_single_pass",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "prompt": {
+            "description": "Describe the specific region to extract.",
+            "title": "Prompt",
+            "type": "string"
+          }
+        },
+        "required": [
+          "prompt"
+        ],
+        "title": "extract_roi_single_pass_args",
+        "type": "object"
+      },
+      "strict": true
+    },
+    "type": "function"
+  },
+  "tool_text": "ROI image returned."
+}

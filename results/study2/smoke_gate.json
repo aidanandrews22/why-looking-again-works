@@ -1,0 +1,102 @@
+{
+  "errors": [],
+  "implementation_hashes": {
+    "agent.py": "0e62a2b22091d16675b4360a50ac5ec2867ae6a5c78aa91fd2a01bd909655595",
+    "benchmarks/frozen_replay.py": "4270413363c38a6d6613d7332f67e59b646c61e3038abedf33b4225319fd9e1e",
+    "benchmarks/frozen_replay_analysis.py": "a80b42990a2c7b33d8fe0337bb433acc13b90ad8f91d8330ee3e7e9176b0ccb2",
+    "benchmarks/paper_audit.py": "eb871b8886eb22d4ea643b6527a4b5fcda62e7d2272f4731bd8e4dd5fc2d8cd4",
+    "benchmarks/paper_audit_analysis.py": "0952df047c29354341414f2b795df1f234d3d20d63bce4300cf286fb8e39e6e3",
+    "benchmarks/probe_analysis.py": "8c811c704a4e4bb863b6fbc7bc09c55807c62cf09b1113f090d76d60f8cfd13e",
+    "config.py": "6109e8d7598102564aeaf2e1502bf4cf5df0c45e8c40748830747c6466331782",
+    "gemma_server.py": "319793a0cfb6699766cb3e6fa2f48d91577a323c65ab647a18ef36544edf5782",
+    "qwen_server.py": "1fe3888b07f7f1df6170ace393e66f38cdd7dcdcc39c858aaf47f111e41b6999",
+    "request_audit.py": "961a43c913a0dd46c91eb94ced0857dcd2c610fa81350abd4b215b5df1593ba9",
+    "roi.py": "ac451e0e1f898a0e50c0c8d8d02e6f13c04ede954cd9abf92a2a5929b26781af",
+    "roi_tool_output.py": "8360918b78c621dd2268ccc1ee34b6eafb33d7b0bf34dd6369c1b0c1c3b3e760",
+    "server_protocol.py": "f69a57e72ea294e32541c3339c62b85e7d2ee062371d703baab0dd7dcd254313",
+    "vlm/__init__.py": "1bd02480c471c8e7d7d40e23c70fea2534b09fa1ca1f59dd4cdf6db80412233b",
+    "vlm/local.py": "a26e329b16d90fa7737a8b3501200c3d23552f67ce425be286bdf13a0852ce5d",
+    "vlm/openai_compatible.py": "9cce6a7384316c3e9f089133c2d908a6954ee25cf83ee868c2d75f2d4d1fa0df"
+  },
+  "passed": true,
+  "prediction_correctness_required": false,
+  "sample_ids": [
+    "zoombench:590",
+    "treebench:83"
+  ],
+  "schema": "aidan_vision.paper_audit_smoke_gate.v2",
+  "vram": {
+    "gemma": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 26966
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23026
+      }
+    ],
+    "gemma@qwen3vl": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 26968
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23276
+      }
+    ],
+    "luna": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 26968
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23026
+      }
+    ],
+    "luna@qwen3vl": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 26968
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23276
+      }
+    ],
+    "qwen38": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 22472
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23026
+      }
+    ],
+    "qwen38@qwen3vl": [
+      {
+        "index": 0,
+        "total_mib": 32607,
+        "used_mib": 22526
+      },
+      {
+        "index": 1,
+        "total_mib": 24564,
+        "used_mib": 23276
+      }
+    ]
+  }
+}

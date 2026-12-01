@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "implementation_sha256": "382109a1b4dd9acccbf6dc1039c89edfca9b4956889817e14c9a532e26eec03c",
+  "passed": true,
+  "schema": "aidan_vision.mechanism_whitebox_gate.v1",
+  "vram": {
+    "index": 1,
+    "torch_max_reserved_mib": 18828,
+    "total_mib": 24564,
+    "used_mib": 19310
+  }
+}

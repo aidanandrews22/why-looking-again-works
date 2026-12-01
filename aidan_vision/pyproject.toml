@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aidan_vision"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "openai-agents",
+    "openai",
+    "Pillow",
+    "requests",
+]
+
+[project.optional-dependencies]
+local = ["accelerate", "numpy", "qwen-vl-utils", "transformers>=4.51.0"]
+# HF agent server (Gemma 3 / Qwen3.5): python hf_gemma3_chat_server.py
+gemma3_hf = ["accelerate", "bitsandbytes", "fastapi", "pillow", "pydantic", "transformers>=4.51.0", "uvicorn"]
+benchmark = ["datasets>=2.16.0"]
+
+[project.scripts]
+aidan-vision = "aidan_vision.__main__:main"
+aidan-vision-docvqa = "aidan_vision.benchmarks.docvqa_run:main"
+aidan-vision-probe-dry = "aidan_vision.benchmarks.vision_probe_manifest:main"
+aidan-vision-probe = "aidan_vision.benchmarks.probe_run:main"
+
+[tool.setuptools.packages.find]
+include = ["aidan_vision*"]

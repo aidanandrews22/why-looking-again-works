@@ -1,0 +1,12 @@
+"""Immutable local model lock for the 2026-08 visual probe."""
+
+AGENT_MODEL_NAME = "gemma-4-31b-it"
+AGENT_REPOSITORY = "turboderp/gemma-4-31b-it-exl3"
+AGENT_REVISION = "9a00242fde07fcfd67247c70db923640c83fcd86"
+AGENT_BASE_URL = "http://127.0.0.1:1234/v1"
+AGENT_MAX_TOKENS = 4096
+AGENT_TIMEOUT_SECONDS = 600.0
+
+DETECTOR_REPOSITORY = "Qwen/Qwen2.5-VL-7B-Instruct"
+DETECTOR_REVISION = "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+DETECTOR_MAX_NEW_TOKENS = 256

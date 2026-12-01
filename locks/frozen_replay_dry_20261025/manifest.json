@@ -1,0 +1,2936 @@
+[
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_4690.jpg",
+    "image_sha256": "7fbbc4f28e251181d6e90e20e7f022dfaadf652f8b03419c936d7efee5caaaf7",
+    "question": "What is the material of the glove?\n(A) rubber\n(B) cotton\n(C) kevlar\n(D) leather\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "0",
+    "row_index": 0,
+    "sample_id": "vstar:0",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_4690.jpg",
+    "split": "test",
+    "stratum": "smoke"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_86101.jpg",
+    "image_sha256": "0a8fd0123fa99598363b94e042de51f72bc79347e11c80f6f4e2725f8cad9e8b",
+    "question": "What is the color of the dustpan?\n(A) purple\n(B) red\n(C) blue\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "1",
+    "row_index": 1,
+    "sample_id": "vstar:1",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_86101.jpg",
+    "split": "test",
+    "stratum": "smoke"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_52155.jpg",
+    "image_sha256": "d5e1101f6757c89cd9fde60822a22cedeeed8d3453bc6b7eb6e9e4a031e6886c",
+    "question": "What is the color of the pet collar?\n(A) purple\n(B) red\n(C) yellow\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "30",
+    "row_index": 30,
+    "sample_id": "vstar:30",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_52155.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_30034.jpg",
+    "image_sha256": "9e91780c84f13addf7deebfb452e066fe8b8f1b311431539b509232c667900e3",
+    "question": "What is the color of the telephone?\n(A) green\n(B) white\n(C) orange\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "31",
+    "row_index": 31,
+    "sample_id": "vstar:31",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_30034.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_5674.jpg",
+    "image_sha256": "dad6d6c380f312421fa03d263f64ae181656da05b0ee14ae5f8818ea7a235797",
+    "question": "What is the color of the water bottle?\n(A) black\n(B) red\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "32",
+    "row_index": 32,
+    "sample_id": "vstar:32",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_5674.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_5346.jpg",
+    "image_sha256": "b2f93dfe497314ed0085143652ca4526b8ae6ff4a9de546e9e05b66b4ce883bb",
+    "question": "What is the color of the man's cap?\n(A) yellow\n(B) red\n(C) gray\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "33",
+    "row_index": 33,
+    "sample_id": "vstar:33",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_5346.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_39678.jpg",
+    "image_sha256": "775b9e431209d38ee87edba968098b1ff164f126a5229f4b66c1f0c13058dfbc",
+    "question": "What is the color of the helmet?\n(A) green\n(B) blue\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "34",
+    "row_index": 34,
+    "sample_id": "vstar:34",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_39678.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_11528.jpg",
+    "image_sha256": "7a7fe73b4b1aed8dfc42bfe7ef4d3a24cfdbaa1aa1dd84b7117b23db5fbf9d20",
+    "question": "What is the color of the woman's bikini?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "35",
+    "row_index": 35,
+    "sample_id": "vstar:35",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_11528.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_4988.jpg",
+    "image_sha256": "0c5d66d4951526efd093c7cb8184c62d77386d973775a8e1a38fa1c43e824720",
+    "question": "What is the color of the flower?\n(A) pink\n(B) yellow\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "36",
+    "row_index": 36,
+    "sample_id": "vstar:36",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_4988.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_16306.jpg",
+    "image_sha256": "0f948b7933e990a331a95012330c7e42e711eb276f13c71f300ecc64aec24de8",
+    "question": "What is the color of the clock?\n(A) black\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "37",
+    "row_index": 37,
+    "sample_id": "vstar:37",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_16306.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_6422.jpg",
+    "image_sha256": "5620308f53d7fcd62d66d195a5bd0e37733b3b44d6bc3e4e2fee85eb39ce5d5a",
+    "question": "Is the color of the motorcycle orange or green?\n(A) green\n(B) orange\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "38",
+    "row_index": 38,
+    "sample_id": "vstar:38",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_6422.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_56573.jpg",
+    "image_sha256": "7675f7e6ac60e233a9e0bde4c320bf15260e984544570e6da8049a9270299911",
+    "question": "What is the color of the bag?\n(A) white\n(B) black\n(C) purple\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "39",
+    "row_index": 39,
+    "sample_id": "vstar:39",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_56573.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_4658.jpg",
+    "image_sha256": "1a37cc9e322c4dfde3097d13283601de36ce3602e10b311c90b4ef71d5582dc0",
+    "question": "Is the color of the motorcycle red or blue?\n(A) red\n(B) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "40",
+    "row_index": 40,
+    "sample_id": "vstar:40",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_4658.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_13337.jpg",
+    "image_sha256": "89cf48f95483dc0590a5eb5ed78778dcfce9373b68a4f374243e8f93d75d3844",
+    "question": "What is the color of the man's cap?\n(A) white\n(B) green\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "41",
+    "row_index": 41,
+    "sample_id": "vstar:41",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_13337.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10204.jpg",
+    "image_sha256": "9c48c4603abc698003455cbbcd7d55ee390e313f6bdbac114245b5b4985dd692",
+    "question": "What is the color of the van?\n(A) red\n(B) white\n(C) silver\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "42",
+    "row_index": 42,
+    "sample_id": "vstar:42",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10204.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_43391.jpg",
+    "image_sha256": "0b2613fb401a0ad96b11a4f9250f7b96fb2a81a44408bb2fdc758ecfe0513e2d",
+    "question": "What is the color of the car?\n(A) red\n(B) white\n(C) silver\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "43",
+    "row_index": 43,
+    "sample_id": "vstar:43",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_43391.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_65476.jpg",
+    "image_sha256": "7253f9bcdef974ea271249d87f2369e7637a964bda7f619d76933ed8574ae9ce",
+    "question": "What is the color of the toothbrush?\n(A) green\n(B) blue\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "44",
+    "row_index": 44,
+    "sample_id": "vstar:44",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_65476.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_42562.jpg",
+    "image_sha256": "ef75635ada67c1917fcc46b31276ace3d9af4e008e6ec8cec9fbe00069d1b8bf",
+    "question": "What is the color of the handbag?\n(A) brown\n(B) black\n(C) red\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "45",
+    "row_index": 45,
+    "sample_id": "vstar:45",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_42562.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_30411.jpg",
+    "image_sha256": "b3952603517ae2a00ca3f2ecf102e104ebd5aa6c40faf994b8f402bdb3420c77",
+    "question": "What is the color of the man's cap?\n(A) white\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "46",
+    "row_index": 46,
+    "sample_id": "vstar:46",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_30411.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10415.jpg",
+    "image_sha256": "bae4c1f06bd1ff48f8bd24c210930852e2e31bceb3efa1c1b3f52bc9ceed3823",
+    "question": "What is the color of the fire hydrant?\n(A) yellow\n(B) white\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "47",
+    "row_index": 47,
+    "sample_id": "vstar:47",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10415.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_79105.jpg",
+    "image_sha256": "24e3395b46db153c59e5c373120012210eaa1348b956e97a109d42552f314ce7",
+    "question": "What is the color of the seesaw?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "48",
+    "row_index": 48,
+    "sample_id": "vstar:48",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_79105.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_29744.jpg",
+    "image_sha256": "f091453fccf0445a65f090edd455ad41ae7e8e348c3f738755c4cd55071e99d3",
+    "question": "What is the color of the plastic stool?\n(A) black\n(B) blue\n(C) white\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "49",
+    "row_index": 49,
+    "sample_id": "vstar:49",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_29744.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_80352.jpg",
+    "image_sha256": "3797dd3109bba96724d6e1143c09f225f06faa1c30e7cde0f15bf47a4c06916b",
+    "question": "What is the color of the motorcycle helmet?\n(A) white\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "50",
+    "row_index": 50,
+    "sample_id": "vstar:50",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_80352.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_25212.jpg",
+    "image_sha256": "7ca8a64e268c7d3429187505263e8da55599a24b3d612f62731bede443d6d955",
+    "question": "What is the color of the helmet?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "51",
+    "row_index": 51,
+    "sample_id": "vstar:51",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_25212.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_19483.jpg",
+    "image_sha256": "7963d046c427dffbec10f8496713224e670a8500ebd2ff9445b0f53c6dbb6448",
+    "question": "What is the color of the luggage?\n(A) red\n(B) yellow\n(C) green\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "52",
+    "row_index": 52,
+    "sample_id": "vstar:52",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_19483.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7081.jpg",
+    "image_sha256": "0f751f49cd0e7bacae26bc7aabd0d737e869e1bfac8061dc4f86d7ea7e726fc7",
+    "question": "What is the color of the trash can?\n(A) black\n(B) yellow\n(C) green\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "53",
+    "row_index": 53,
+    "sample_id": "vstar:53",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7081.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_35748.jpg",
+    "image_sha256": "82e689ad10fafc8b118a8ab587ebcc2c9850a0f4a533576b638c200b1f4ff901",
+    "question": "What is the color of the scooter?\n(A) orange\n(B) green\n(C) black\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "54",
+    "row_index": 54,
+    "sample_id": "vstar:54",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_35748.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_59482.jpg",
+    "image_sha256": "afda17ca70157b030439d211abedeafb97d8ee8ee2db460d7af528fd591f279a",
+    "question": "What is the color of the dress?\n(A) white\n(B) black\n(C) pink\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "55",
+    "row_index": 55,
+    "sample_id": "vstar:55",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_59482.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_25835.jpg",
+    "image_sha256": "1cf1a784386776c6a815a0b6c912248cfec18efee34cceef7fd768db7efd2087",
+    "question": "What is the color of the cyclist's box?\n(A) green\n(B) black\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "56",
+    "row_index": 56,
+    "sample_id": "vstar:56",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_25835.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_30179.jpg",
+    "image_sha256": "8292c5f9f792a165c66d974a8f8ea0bbb9a3eafd2df7678246dac8cd24aa55fe",
+    "question": "What is the color of the bicycle?\n(A) yellow\n(B) white\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "57",
+    "row_index": 57,
+    "sample_id": "vstar:57",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_30179.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_25219.jpg",
+    "image_sha256": "5a1dddfe2a7659af22371ed810f44ec00883e98761be3bcb41f902066a66e38e",
+    "question": "What is the color of the flag?\n(A) red and yellow\n(B) blue and yellow\n(C) blue and red\n(D) green and white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "58",
+    "row_index": 58,
+    "sample_id": "vstar:58",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_25219.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_38195.jpg",
+    "image_sha256": "6ffcf6a1870310d425ed9da2562f53f2821987d93aa8d088680fd0944d88c198",
+    "question": "What is the color of the cyclist's bag?\n(A) orange and black\n(B) white and red\n(C) red and blue\n(D) blue and gray\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "59",
+    "row_index": 59,
+    "sample_id": "vstar:59",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_38195.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_20519.jpg",
+    "image_sha256": "e30fe2d013e11a5da655a46e65930d77e40e098f8a8141a1a3fab36fa50249f4",
+    "question": "What is the breed of the dog?\n(A) Husky\n(B) corgi\n(C) Dalmatian\n(D) golden retriever\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "60",
+    "row_index": 60,
+    "sample_id": "vstar:60",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_20519.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_717.jpg",
+    "image_sha256": "22f0696025998e56fa24ffca4ed30a4da8ad8402a95aef67377bfa5815a4fd35",
+    "question": "What is the color of the dog?\n(A) white\n(B) brown\n(C) golden\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "61",
+    "row_index": 61,
+    "sample_id": "vstar:61",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_717.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_66699.jpg",
+    "image_sha256": "b4a4a836484cfa1f6c7cc56ca6f42b76f9bc92f32af2daa8aac50a1dff546261",
+    "question": "What is the color of the motorcycle?\n(A) orange\n(B) red\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "62",
+    "row_index": 62,
+    "sample_id": "vstar:62",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_66699.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_4020.jpg",
+    "image_sha256": "8ea6c13f6ef913bd563a4c50ae60b168a9e7ca4c74f8e07384b39cad45fd51ea",
+    "question": "What is the color of the car?\n(A) blue\n(B) black\n(C) red\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "63",
+    "row_index": 63,
+    "sample_id": "vstar:63",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_4020.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10225.jpg",
+    "image_sha256": "fcafdbf96253c5936db0ca9b96e7c7dc881f7abf609c4ff53edc95eb46c8de3b",
+    "question": "Does the kid have curly hair or straight hair?\n(A) curly hair\n(B) straight hair\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "64",
+    "row_index": 64,
+    "sample_id": "vstar:64",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10225.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_80880.jpg",
+    "image_sha256": "2b83fc7437a8cba84b9f86b27be11021709f39dee0d78358d3bae0dcd7444221",
+    "question": "What is the color of the broom?\n(A) black\n(B) yellow\n(C) gray\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "65",
+    "row_index": 65,
+    "sample_id": "vstar:65",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_80880.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_84131.jpg",
+    "image_sha256": "5d500d4e76f84fc9537833469f9c3cbf4d72f8b61c6b7245792f8b340eaea2c2",
+    "question": "What is the color of the body of the bucket?\n(A) green\n(B) white\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "66",
+    "row_index": 66,
+    "sample_id": "vstar:66",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_84131.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_30935.jpg",
+    "image_sha256": "4637032694d4df5d753ce867091e1b564efb3baf49dc222d645cb506a440b1cc",
+    "question": "What is the color of the scarf?\n(A) red\n(B) green\n(C) white\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "67",
+    "row_index": 67,
+    "sample_id": "vstar:67",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_30935.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10033.jpg",
+    "image_sha256": "05ffb7c86eb8b6645bab7709b386afe83645a8a37c75679e83e7358880e8f0cc",
+    "question": "Is the flag red or white?\n(A) white\n(B) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "68",
+    "row_index": 68,
+    "sample_id": "vstar:68",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10033.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10720.jpg",
+    "image_sha256": "7eb38e6c2bc0572fcf72fd9b159347011d264787db051a15cc76003019192610",
+    "question": "How many people are in the oil painting?\n(A) 4 people\n(B) 0 people\n(C) 2 people\n(D) 1 person\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "69",
+    "row_index": 69,
+    "sample_id": "vstar:69",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10720.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_38610.jpg",
+    "image_sha256": "ebdea79a8059f59b65d5de06cd2e30e9f8095714de4f051644f531195c51194d",
+    "question": "What is the color of the dog?\n(A) gray\n(B) black\n(C) brown\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "70",
+    "row_index": 70,
+    "sample_id": "vstar:70",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_38610.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10701.jpg",
+    "image_sha256": "3982576f32813d6a0a5351ef6cdbcbeed0a4d68196ce4e742ae1680d1bde47c8",
+    "question": "What is the color of the paraglider?\n(A) white\n(B) blue\n(C) pink\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "71",
+    "row_index": 71,
+    "sample_id": "vstar:71",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10701.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_19272.jpg",
+    "image_sha256": "e3c8df1a142cbb6b2b8b4a8c1fcc367a1a7eaae9440385b79031b43e6f9fae4a",
+    "question": "What is the color of the woman's dress?\n(A) pink\n(B) red\n(C) black\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "72",
+    "row_index": 72,
+    "sample_id": "vstar:72",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_19272.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7347.jpg",
+    "image_sha256": "82c745aeddb8b0b5a66259ac4e63a6f415dfa5eb0031409611a323b196063757",
+    "question": "What is the color of the cleaning cloth?\n(A) blue\n(B) red\n(C) white\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "73",
+    "row_index": 73,
+    "sample_id": "vstar:73",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7347.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_64897.jpg",
+    "image_sha256": "e152108fe195987badf1e5e68c5c079f8e047e6f70efae101f7a775635db2fb2",
+    "question": "What is the color of the umbrella?\n(A) purple\n(B) black\n(C) blue\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "74",
+    "row_index": 74,
+    "sample_id": "vstar:74",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_64897.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_28392.jpg",
+    "image_sha256": "459d7283fa94b8caefcadb52f7e25c956ce52c9886719732b4f710481fe133c3",
+    "question": "What is the color of the backpack?\n(A) gray\n(B) white\n(C) yellow\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "75",
+    "row_index": 75,
+    "sample_id": "vstar:75",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_28392.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_60786.jpg",
+    "image_sha256": "f72f062d1d20fab8f6fbd2012fe8cbdfb7c4a567e035c1dfebd64f4c2938d6b5",
+    "question": "What is the color of the umbrella?\n(A) red\n(B) blue\n(C) black\n(D) purple\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "76",
+    "row_index": 76,
+    "sample_id": "vstar:76",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_60786.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_63876.jpg",
+    "image_sha256": "e46eaa3269664a06ea9055c67f879704f49b0f9160940a49357168fa8dbcc448",
+    "question": "What is the color of the baby carriage?\n(A) red\n(B) blue\n(C) black\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "77",
+    "row_index": 77,
+    "sample_id": "vstar:77",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_63876.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_16854.jpg",
+    "image_sha256": "70d41e075be7c2870e66241ee2d429e62621eee3e1b8c0240b152817acb9513e",
+    "question": "What is the color of the watch?\n(A) blue\n(B) silver\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "78",
+    "row_index": 78,
+    "sample_id": "vstar:78",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_16854.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7065.jpg",
+    "image_sha256": "6349b23527a846a18675aa243e4282370b38f97e5fafa630893622a51dd4d152",
+    "question": "Is the color of the bus red or yellow?\n(A) yellow\n(B) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "79",
+    "row_index": 79,
+    "sample_id": "vstar:79",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7065.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_55722.jpg",
+    "image_sha256": "3961e519b441d898184332d944176a60a5581f092d5190fa21a80307033de6bd",
+    "question": "What is the color of the flute?\n(A) black\n(B) white\n(C) yellow\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "80",
+    "row_index": 80,
+    "sample_id": "vstar:80",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_55722.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_26085.jpg",
+    "image_sha256": "9025100e7b27e4be15426c06c43dd881a8ede29b710a0a6f66a7014af1229d05",
+    "question": "What is the color of the flag?\n(A) red\n(B) yellow\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "81",
+    "row_index": 81,
+    "sample_id": "vstar:81",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_26085.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_66657.jpg",
+    "image_sha256": "0b2ef2f07bb690e45b07b8ebd9893126b1044296fd55938d6abdf49cb687a5bc",
+    "question": "What is the color of the soda can?\n(A) silver\n(B) red\n(C) white\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "82",
+    "row_index": 82,
+    "sample_id": "vstar:82",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_66657.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_31511.jpg",
+    "image_sha256": "790aad9a5d088d4a363bff4d6d21c2014d998f08e1005e575d9a9b8826c29048",
+    "question": "What is the color of the handbag?\n(A) white\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "83",
+    "row_index": 83,
+    "sample_id": "vstar:83",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_31511.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_68625.jpg",
+    "image_sha256": "9c7b7684c5d697679a8d8c884d0cb99863ef032407fa78e68384d6b5214ea4a0",
+    "question": "What is the color of the straw?\n(A) black\n(B) red\n(C) pink\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "84",
+    "row_index": 84,
+    "sample_id": "vstar:84",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_68625.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_34040.jpg",
+    "image_sha256": "5953e55ed420328a2a40f8ccd6930f80f2dd1ea82b83f2a0bc1c67aaa8acbca5",
+    "question": "What is the color of the bus?\n(A) blue\n(B) red\n(C) yellow\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "85",
+    "row_index": 85,
+    "sample_id": "vstar:85",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_34040.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_29509.jpg",
+    "image_sha256": "e3aff5f93fbb9da76f8045ba8b897aa8e0cfe81560f31bfa7b2cfdae2d6f5936",
+    "question": "What is the color of the trash can?\n(A) black\n(B) silver\n(C) yellow\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "86",
+    "row_index": 86,
+    "sample_id": "vstar:86",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_29509.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_41908.jpg",
+    "image_sha256": "b92da97e1ca952b7eb951a5c34af240f9b3d8eb577bf9eb71a0982fb79977c64",
+    "question": "What is the color of the guard's glove?\n(A) black\n(B) white\n(C) blue\n(D) brown\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "87",
+    "row_index": 87,
+    "sample_id": "vstar:87",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_41908.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7429.jpg",
+    "image_sha256": "870500384ffae8497c8275db6a522e646c4675d10b7d0a00a11cd529f6f2483c",
+    "question": "What is the color of the comb?\n(A) brown\n(B) red\n(C) purple\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "88",
+    "row_index": 88,
+    "sample_id": "vstar:88",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7429.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_55332.jpg",
+    "image_sha256": "21b65392c99d7e7ae79752c6fae072b199dd681701a5c2f34d3d8ace429f29b3",
+    "question": "What is the color of the electric rickshaw?\n(A) green\n(B) red\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "89",
+    "row_index": 89,
+    "sample_id": "vstar:89",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_55332.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_17108.jpg",
+    "image_sha256": "951fc7b4a6b8f2c1caffb216d1d33afe0eec824c867ba35e9234151f0938b119",
+    "question": "What is the color of the truck?\n(A) white\n(B) black\n(C) yellow\n(D) silver\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "90",
+    "row_index": 90,
+    "sample_id": "vstar:90",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_17108.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_4203.jpg",
+    "image_sha256": "f3a1d7c441451dcd4148fc84205aafd4f077e1d9b2b65b24c535a67514976507",
+    "question": "What is the color of the chair?\n(A) green\n(B) yellow\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "91",
+    "row_index": 91,
+    "sample_id": "vstar:91",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_4203.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_16825.jpg",
+    "image_sha256": "6ee73eb9973d00737ff5c4901c9ae3f5d168e0da44f5992d1d5fab0e21b6e174",
+    "question": "What is the color of the messenger bag?\n(A) red\n(B) brown\n(C) white\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "92",
+    "row_index": 92,
+    "sample_id": "vstar:92",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_16825.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_42585.jpg",
+    "image_sha256": "ec03c16f9dc656c5def6b794f3c429452ed51b0a1ad0db63a135e5744d6bbde9",
+    "question": "What is the color of the helmet?\n(A) white\n(B) yellow\n(C) black\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "93",
+    "row_index": 93,
+    "sample_id": "vstar:93",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_42585.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_9877.jpg",
+    "image_sha256": "6a2395e0df954a06dc8ad79ac23e83df0c5dc7fd146ebaa42ef4c8f203d4f806",
+    "question": "What is the color of the backpack?\n(A) red\n(B) black\n(C) white\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "94",
+    "row_index": 94,
+    "sample_id": "vstar:94",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_9877.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_11405.jpg",
+    "image_sha256": "c09342d252635967777c51d5d73e48f4b84875e3bf9b92c1d3ad1c913a18979f",
+    "question": "What is the color of the watchband?\n(A) purple\n(B) blue\n(C) red\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "95",
+    "row_index": 95,
+    "sample_id": "vstar:95",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_11405.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_66471.jpg",
+    "image_sha256": "3f8f1beb8c26329dbe97e1c7d6d3900f25cf1be0c72bfece1f74a1989316e697",
+    "question": "What is the color of the bottle cap?\n(A) blue\n(B) white\n(C) red\n(D) orange\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "96",
+    "row_index": 96,
+    "sample_id": "vstar:96",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_66471.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_11290.jpg",
+    "image_sha256": "baa3403902f49d4e7d89e839b08627399195b677c4aa7f911346aa58230e7df2",
+    "question": "What is the color of the umbrella?\n(A) red\n(B) blue\n(C) black\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "97",
+    "row_index": 97,
+    "sample_id": "vstar:97",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_11290.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_5281.jpg",
+    "image_sha256": "ce3648833dc8d324ef23da827759f3cb33c022d5b2f6ea84b6b76a981ddbb4b1",
+    "question": "Does the flag have two or three colors?\n(A) two colors\n(B) three colors\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "98",
+    "row_index": 98,
+    "sample_id": "vstar:98",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_5281.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_59664.jpg",
+    "image_sha256": "44e00589023f7271859138616ac7e9f4830aef6034e739fe832798b7f6314ce6",
+    "question": "What is the color of the dog?\n(A) gray\n(B) yellow\n(C) brown\n(D) black and white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "99",
+    "row_index": 99,
+    "sample_id": "vstar:99",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_59664.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_38669.jpg",
+    "image_sha256": "61e98ae88df3673bf7e77f2a0cdc4bc6d4c4e29326e7f9f4aea22d95b5cda100",
+    "question": "What is the color of the woman's handbag?\n(A) white\n(B) red\n(C) brown\n(D) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "100",
+    "row_index": 100,
+    "sample_id": "vstar:100",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_38669.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_27986.jpg",
+    "image_sha256": "53b669046587cee8fbafb94f33b53067f48f8d580198aa6061ca6c615da98d30",
+    "question": "What is the color of the life buoy?\n(A) green and white\n(B) red and white\n(C) yellow and red\n(D) blue and white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "101",
+    "row_index": 101,
+    "sample_id": "vstar:101",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_27986.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_86882.jpg",
+    "image_sha256": "d9cdafae3804b8dc544390351fe66a3833972f1132d4fb3d4f5b7558c426a479",
+    "question": "What is the color of the mailbox?\n(A) red\n(B) white\n(C) black\n(D) yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "102",
+    "row_index": 102,
+    "sample_id": "vstar:102",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_86882.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_70112.jpg",
+    "image_sha256": "35f816a2393e5ba31fb50718495336adaee52e5f3bbffee2ac0e71e4531a65c0",
+    "question": "What is the color of the lock?\n(A) yellow\n(B) silver\n(C) golden\n(D) red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "103",
+    "row_index": 103,
+    "sample_id": "vstar:103",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_70112.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7668.jpg",
+    "image_sha256": "10eff9ab60a8af14972a6e666f7f1facf69a85532a1ffd15083450ca4f500b9c",
+    "question": "What is the color of the tent?\n(A) yellow\n(B) green\n(C) blue\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "104",
+    "row_index": 104,
+    "sample_id": "vstar:104",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7668.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7609.jpg",
+    "image_sha256": "28fd54a4ae9fa62e0d2a99499ce6b877f3046ccf5d158870bf0bbaabe4c0c419",
+    "question": "What is the color of the bottle cap?\n(A) white\n(B) black\n(C) red\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "105",
+    "row_index": 105,
+    "sample_id": "vstar:105",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7609.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_11370.jpg",
+    "image_sha256": "d20c4e3ba61f2f73afeb2b7142bc3bb5d9a1337a074fd3c6696527f021ad26bd",
+    "question": "What is the color of the earring?\n(A) blue\n(B) red\n(C) silver\n(D) pink\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "106",
+    "row_index": 106,
+    "sample_id": "vstar:106",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_11370.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_1244.jpg",
+    "image_sha256": "71af4b9af3602e66bf59a8b8c3b55e6be83b701ce8a5fb050c06efe79101b053",
+    "question": "What is the color of the apples?\n(A) green\n(B) yellow\n(C) red\n(D) dark red\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "107",
+    "row_index": 107,
+    "sample_id": "vstar:107",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_1244.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_51837.jpg",
+    "image_sha256": "1809cc9e7676908bc28d63caa1ee5103f49e7442c65d26538992581fbbba7553",
+    "question": "What is the color of the swim ring?\n(A) white\n(B) yellow\n(C) blue\n(D) orange\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "108",
+    "row_index": 108,
+    "sample_id": "vstar:108",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_51837.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_58805.jpg",
+    "image_sha256": "e691b60dc53d60a739271c13b0c93664bb8f48661a8c7218ac49805dd6dbc396",
+    "question": "What is the color of the tablecloth?\n(A) green\n(B) red\n(C) white\n(D) blue\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "109",
+    "row_index": 109,
+    "sample_id": "vstar:109",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_58805.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_31451.jpg",
+    "image_sha256": "8bfa3b8e5ba697aeea5ac3a50307afef5d8920150139f062fc47b0db3140188f",
+    "question": "What is the color of the hat?\n(A) black\n(B) pink\n(C) yellow\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "110",
+    "row_index": 110,
+    "sample_id": "vstar:110",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_31451.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10885.jpg",
+    "image_sha256": "f32491dd101c92615b6b536bf16b15fda6f2d273385d5b3bc8aec9699ef4219a",
+    "question": "Is the flag blue and yellow or red and yellow?\n(A) red and yellow\n(B) blue and yellow\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "111",
+    "row_index": 111,
+    "sample_id": "vstar:111",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10885.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "D",
+    "answers": [
+      "D"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_7683.jpg",
+    "image_sha256": "4081ecf7e44b1723a82ebd838845aaf332f60db91e85faa12dc1a964d5855685",
+    "question": "What is the color of the bench?\n(A) gray\n(B) red\n(C) yellow\n(D) green\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "112",
+    "row_index": 112,
+    "sample_id": "vstar:112",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_7683.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_9957.jpg",
+    "image_sha256": "14f0428e4b6b775ddf201d557620672a62ac7fef1e4cf5949411864eef7031bf",
+    "question": "Is the color of the plastic bucket black or green?\n(A) green\n(B) black\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "113",
+    "row_index": 113,
+    "sample_id": "vstar:113",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_9957.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "C",
+    "answers": [
+      "C"
+    ],
+    "category": "direct_attributes",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/direct_attributes/sa_10052.jpg",
+    "image_sha256": "a27b465130715a16b83f8f410fb764f8114ff55542d508cda5eaf562f0be13bf",
+    "question": "What is the color of the plastic basin?\n(A) blue\n(B) yellow\n(C) pink\n(D) white\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "114",
+    "row_index": 114,
+    "sample_id": "vstar:114",
+    "source": "craigwu/vstar_bench",
+    "source_image": "direct_attributes/sa_10052.jpg",
+    "split": "test",
+    "stratum": "primary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_69962.jpg",
+    "image_sha256": "1227289d1fea51078f0d0183058803bdcad16060d1de84a3e01a1da8ed390c08",
+    "question": "Is the telephone on the left or right side of the hand lamp?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "115",
+    "row_index": 115,
+    "sample_id": "vstar:115",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_69962.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_19421.jpg",
+    "image_sha256": "50c3d32bb86f6b6b0d72130f5a75d3504a083aa0b877bed7e919671d53d85838",
+    "question": "Is the red car on the left or right side of the police car?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "116",
+    "row_index": 116,
+    "sample_id": "vstar:116",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_19421.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_7228.jpg",
+    "image_sha256": "e0d81c848bf14791e021d61b0b902695c371a91ea795e8ad6cdfcf2ec4c98a55",
+    "question": "Is the drum on the left or right side of the yellow balloon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "117",
+    "row_index": 117,
+    "sample_id": "vstar:117",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_7228.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_6183.jpg",
+    "image_sha256": "95e65f8223b3d0bdfaa4793e2791efd675d353707fc7e454f8f57b3051c60493",
+    "question": "Is the motorcycle on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "118",
+    "row_index": 118,
+    "sample_id": "vstar:118",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_6183.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_41869.jpg",
+    "image_sha256": "5b54d1cbdacce50cd197d6c2940790486ed0d88ddcb87f2d916dbbec90a672c3",
+    "question": "Is the cyclist on the left or right side of the sculpture?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "119",
+    "row_index": 119,
+    "sample_id": "vstar:119",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_41869.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_79349.jpg",
+    "image_sha256": "2cb74a937bece0386625242f491689376b3c727bb44d55bc5808291cc5183fc1",
+    "question": "Is the baby stroller on the left or right side of the person in orange?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "120",
+    "row_index": 120,
+    "sample_id": "vstar:120",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_79349.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_4137.jpg",
+    "image_sha256": "26983f23d4551c3a2499918b096ea0cea30cd05cf89eace0bcf0ca741327c6b3",
+    "question": "Is the red backpack on the left or right side of the clock?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "121",
+    "row_index": 121,
+    "sample_id": "vstar:121",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_4137.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_28639.jpg",
+    "image_sha256": "d8571fbed941515de45006a17386df8281bd382ef4d311bb3fcf3442c9721de8",
+    "question": "Is the bell above or below the clock?\n(A) above\n(B) below\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "122",
+    "row_index": 122,
+    "sample_id": "vstar:122",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_28639.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_5593.jpg",
+    "image_sha256": "ef160def0cdca690bf981da2a35e860b5089d5bc3d365141e1b3e2390e524563",
+    "question": "Is the orange luggage on the left or right side of the purple umbrella?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "123",
+    "row_index": 123,
+    "sample_id": "vstar:123",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_5593.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_31586.jpg",
+    "image_sha256": "a5285c32e56c711aab09793a2f4f5cd2a947e3083cb5a061373b92e95d564a7d",
+    "question": "Is the dog on the left or right side of the golden tower?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "124",
+    "row_index": 124,
+    "sample_id": "vstar:124",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_31586.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_52228.jpg",
+    "image_sha256": "e6662fc523b62332236443c31323e0bc76baf873fa8201d3575b78bc53fcaf37",
+    "question": "Is the shark doll above or below the banana doll?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "125",
+    "row_index": 125,
+    "sample_id": "vstar:125",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_52228.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_61121.jpg",
+    "image_sha256": "610bf00d3a90e018d4a2927f3354f68e5473d9f5e6e95f0279aa6f0b3ccb2888",
+    "question": "Is the trash can on the left or right side of the baby carriage?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "126",
+    "row_index": 126,
+    "sample_id": "vstar:126",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_61121.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_53509.jpg",
+    "image_sha256": "69a87b03bb8b46583abb956676e6d26fef0d00e6ef351415f77a7d3c0671bb99",
+    "question": "Is the seesaw on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "127",
+    "row_index": 127,
+    "sample_id": "vstar:127",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_53509.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_10313.jpg",
+    "image_sha256": "5491aed21a5a7c4fca97489bb542ba29309ddb3ab4e1fda2b47a8734ae55bca8",
+    "question": "Is the umbrella on the left or right side of the traffic light?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "128",
+    "row_index": 128,
+    "sample_id": "vstar:128",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_10313.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_23098.jpg",
+    "image_sha256": "920ee19619c00bf4d047508abda10fc3473e77dcb965c5ba2f9fe956f08912be",
+    "question": "Is the cyclist on the left or right side of the woman's handbag?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "129",
+    "row_index": 129,
+    "sample_id": "vstar:129",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_23098.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_7826.jpg",
+    "image_sha256": "932538c8caed9ec00f65fcffcb118e55547977539d2742ac727d55e041c5ebda",
+    "question": "Is the wristband on the left or right side of the dog?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "130",
+    "row_index": 130,
+    "sample_id": "vstar:130",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_7826.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_25747.jpg",
+    "image_sha256": "941f61e7145d29ecdfc839c8e35006c13f48af76ab832422ad4ffea8859a4aa9",
+    "question": "Is the dog on the left or right side of the train?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "131",
+    "row_index": 131,
+    "sample_id": "vstar:131",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_25747.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_40188.jpg",
+    "image_sha256": "75940a9b9211e7f2e0244612fc991dbce4f88aa0151bc67f7ea42a0a6c75b110",
+    "question": "Is the soccer ball on the left or right side of the water dispenser?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "132",
+    "row_index": 132,
+    "sample_id": "vstar:132",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_40188.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_3194.jpg",
+    "image_sha256": "3d4f21c15443d1d21933cdd6a33a3080ffbdbebb9486e4e39321109eb1b5ec93",
+    "question": "Is the dog on the left or right side of the scooter?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "133",
+    "row_index": 133,
+    "sample_id": "vstar:133",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_3194.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_5156.jpg",
+    "image_sha256": "fa3c7bfca90dafb81e9b4fc64bfa798bc49afa60f1d0dd8144491f017f25ed1e",
+    "question": "Is the trash can on the left or right side of the black chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "134",
+    "row_index": 134,
+    "sample_id": "vstar:134",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_5156.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_69634.jpg",
+    "image_sha256": "28a5612eec49012d7cc88f936f36be8ee6dfc640b398f036f1ea6ad757432abb",
+    "question": "Is the person with white trousers on the left or right side of the person in blue?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "135",
+    "row_index": 135,
+    "sample_id": "vstar:135",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_69634.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_24031.jpg",
+    "image_sha256": "a5ef8088df1cf73a56aeb351056f3ebc9e999fae4a9584026b15e1ac29b2e9dd",
+    "question": "Is the dog on the left or right side of the river?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "136",
+    "row_index": 136,
+    "sample_id": "vstar:136",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_24031.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_80084.jpg",
+    "image_sha256": "bb2bb4651db1f94119db07b0deb40955a404c110f5098179bc439a2183f769af",
+    "question": "Is the blue bench on the left or right side of the green door?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "137",
+    "row_index": 137,
+    "sample_id": "vstar:137",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_80084.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_3796.jpg",
+    "image_sha256": "654a632d8050709a04d491923c4b28d920f547ed3a21a9241a2ddaaf198b8db0",
+    "question": "Is the dog on the left or right side of the bicycle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "138",
+    "row_index": 138,
+    "sample_id": "vstar:138",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_3796.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_23264.jpg",
+    "image_sha256": "8ae15b659062f128c888efeb9ac37eda433445e2e6e1bd2b55da3a948ac18b60",
+    "question": "Is the blue truck on the left or right side of the white vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "139",
+    "row_index": 139,
+    "sample_id": "vstar:139",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_23264.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_56362.jpg",
+    "image_sha256": "ebf3418eeb147ffa42dcc66615a08a45bb3a983034455599dbc1c5485531df42",
+    "question": "Is the bucket on the left or right side of the plunger?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "140",
+    "row_index": 140,
+    "sample_id": "vstar:140",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_56362.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_64554.jpg",
+    "image_sha256": "b20cc8c964d1793a741b34198b7fc40cb768f81b6db98ee39a7cd3ae0cec819e",
+    "question": "Is the green statue on the left or right side of the white statue?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "141",
+    "row_index": 141,
+    "sample_id": "vstar:141",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_64554.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_31038.jpg",
+    "image_sha256": "67cb41b840b2ff7c173b3d78b7dce065f524ab97df696f12320ff3a6a5b70d31",
+    "question": "Is the man with green shorts on the left or right side of the blue boat?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "142",
+    "row_index": 142,
+    "sample_id": "vstar:142",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_31038.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_30441.jpg",
+    "image_sha256": "9e6df6c240572ee243392281377d35eaab96fa34f0f9a07a1d47b9fcafdaa48a",
+    "question": "Is the man with yellow cap on the left or right side of the lamp post?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "143",
+    "row_index": 143,
+    "sample_id": "vstar:143",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_30441.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_6887.jpg",
+    "image_sha256": "40682483372a90b0eb46e2dbe45f4e57a224b315b1a5d5b83ecaac82a73a99c7",
+    "question": "Is the green handbag on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "144",
+    "row_index": 144,
+    "sample_id": "vstar:144",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_6887.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_59351.jpg",
+    "image_sha256": "31d64177507dace7acbdd2eb4b5315e6b1d8a3f86dd40b482c680f4881dbb29d",
+    "question": "Is the shopping cart on the left or right side of the dog?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "145",
+    "row_index": 145,
+    "sample_id": "vstar:145",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_59351.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_62287.jpg",
+    "image_sha256": "d76f6f9875b7cd9e2b69e274202200d239c4920a5ac5e493383dc60026730952",
+    "question": "Is the switch on the left or right side of the towel?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "146",
+    "row_index": 146,
+    "sample_id": "vstar:146",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_62287.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_34291.jpg",
+    "image_sha256": "a26ccd8df87803c6bc207f7215640400cd4fc8ce8f2a00047f9d9358d4a20ac1",
+    "question": "Is the silver vehicle on the left or right side of the red vehicle?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "147",
+    "row_index": 147,
+    "sample_id": "vstar:147",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_34291.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_31784.jpg",
+    "image_sha256": "9021d99227c04b45680a66392a62f5083a4ede83b5b497ec1dbd2232937c1ea6",
+    "question": "Is the shovel on the left or right side of the house?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "148",
+    "row_index": 148,
+    "sample_id": "vstar:148",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_31784.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_3053.jpg",
+    "image_sha256": "d72f31fb1b2521c36c45cf6097c168861250ec71b7234962f467aa20b0f08e2d",
+    "question": "Is the yellow trash can on the left or right side of the motorcycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "149",
+    "row_index": 149,
+    "sample_id": "vstar:149",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_3053.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_36787.jpg",
+    "image_sha256": "263c0fdea126ebc5dbc0689a068c13ace7afde0ea2764b0e9c47ff70a326b7fb",
+    "question": "Is the suitcase on the left or right side of the river?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "150",
+    "row_index": 150,
+    "sample_id": "vstar:150",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_36787.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_25678.jpg",
+    "image_sha256": "685f71fe37ec617aba34be9970d91722c8caaabf69b149777b16312c9594fb7d",
+    "question": "Is the red chair on the left or right side of the road?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "151",
+    "row_index": 151,
+    "sample_id": "vstar:151",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_25678.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_51681.jpg",
+    "image_sha256": "03d35c80a834947628ad9b0e0aa80550c7117409ba9548a022be019caddd630f",
+    "question": "Is the bowl on the left or right side of the faucet?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "152",
+    "row_index": 152,
+    "sample_id": "vstar:152",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_51681.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_65804.jpg",
+    "image_sha256": "cf3ec0b4a40090b4ad767eedaf8d6ea4979e760af4cd5402193242accc08f4b7",
+    "question": "Is the white truck on the left or right side of the red truck?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "153",
+    "row_index": 153,
+    "sample_id": "vstar:153",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_65804.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_62783.jpg",
+    "image_sha256": "c0e79858b9cbb8f2108d0234cd5bf44389c75cd219546d79e4ab8f8b9ee729b2",
+    "question": "Is the pillar box on the left or right side of the telephone booth?\n(A) right.\n(B) left.\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "154",
+    "row_index": 154,
+    "sample_id": "vstar:154",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_62783.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_64142.jpg",
+    "image_sha256": "1e009b4410893a072cc2a46dcf9c3669df8984fed431a2ea72ad522062bb1f39",
+    "question": "Is the motorcyclist on the left or right side of the truck?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "155",
+    "row_index": 155,
+    "sample_id": "vstar:155",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_64142.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_24971.jpg",
+    "image_sha256": "1ef4d928d78bf1e285cd92f2d34c229513c6e6a85c771347c8e99e7f31311273",
+    "question": "Is the baby carriage on the left or right side of the cone?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "156",
+    "row_index": 156,
+    "sample_id": "vstar:156",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_24971.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_7626.jpg",
+    "image_sha256": "bb357d1e7d9da75adeb20273ffe78e282011db796496e00b8abd59db5cd9a0ff",
+    "question": "Is the sky wheel on the left or right side of the person on the horse?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "157",
+    "row_index": 157,
+    "sample_id": "vstar:157",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_7626.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_58331.jpg",
+    "image_sha256": "e6f507a61aa384a69ad8a390365d5298303e58bdfdc2800cc9d70f096680169e",
+    "question": "Is the pillar box on the left or right side of the man with the cane?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "158",
+    "row_index": 158,
+    "sample_id": "vstar:158",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_58331.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_57960.jpg",
+    "image_sha256": "e1259170f87f6fd4654cc4b8002f9fadb042fcdef955c8022283fc5a61f6fca6",
+    "question": "Is the motorcycle on the left or right side of the street?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "159",
+    "row_index": 159,
+    "sample_id": "vstar:159",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_57960.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_83235.jpg",
+    "image_sha256": "6f56c068c6b9b03743d7650406c6560dcdc81c26349b47b3bed65d2902cdd842",
+    "question": "Is the blue luggage on the left or right side of the bus?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "160",
+    "row_index": 160,
+    "sample_id": "vstar:160",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_83235.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_23575.jpg",
+    "image_sha256": "e93342f9d7063a579ad86523e6514e5157590d0427026a8cad03fa26fc904085",
+    "question": "Is the small red car on the left or right side of the baby carriage?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "161",
+    "row_index": 161,
+    "sample_id": "vstar:161",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_23575.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_24464.jpg",
+    "image_sha256": "d5c7c6cee7746acf226e48897c89367eb4b4d30a322d40e9b4ce813e2457a53c",
+    "question": "Is the woman with a backpack on the left or right side of the person with a beanie?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "162",
+    "row_index": 162,
+    "sample_id": "vstar:162",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_24464.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_4953.jpg",
+    "image_sha256": "dcbfafc1e4d7f40621f7531543e881bf2fce779d96b4e9546f566fabc8bd62f4",
+    "question": "Is the kid with black shirt on the left or right side of the kid with blue shirt?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "163",
+    "row_index": 163,
+    "sample_id": "vstar:163",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_4953.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_65606.jpg",
+    "image_sha256": "4951d918f0d85fddab875c4e1b50299ec4e4766cb11272bc8d204623fe411113",
+    "question": "Is the yellow car on the left or right side of the pool?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "164",
+    "row_index": 164,
+    "sample_id": "vstar:164",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_65606.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_87051.jpg",
+    "image_sha256": "7cf9cca5c863c5d5dc70e1ae11590ec3179e641641b91a4cfdb9b064379a28fa",
+    "question": "Is the green bucket on the left or right side of the red tent?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "165",
+    "row_index": 165,
+    "sample_id": "vstar:165",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_87051.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_45802.jpg",
+    "image_sha256": "419db1f0ffb5348d6ed2d1e5d8560a4e0a37413ad47f27ed8d5fdae44bf73e33",
+    "question": "Is the blue bottle on the left or right side of the carton?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "166",
+    "row_index": 166,
+    "sample_id": "vstar:166",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_45802.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_23298.jpg",
+    "image_sha256": "90cc4aded19429d529793b50aa10ef2744bd09a1797c314a11a5a976afe58dd3",
+    "question": "Is the wheelchair on the left or right side of the lamp post?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "167",
+    "row_index": 167,
+    "sample_id": "vstar:167",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_23298.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_69550.jpg",
+    "image_sha256": "36879ad264a49dec27d06294f9a60aa94bf86cebcc0cc130aeb4e5c418e2d3cb",
+    "question": "Is the dog on the left or right side of the blue bicycle?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "168",
+    "row_index": 168,
+    "sample_id": "vstar:168",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_69550.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_61594.jpg",
+    "image_sha256": "b64b000a753943275288cc64ffcb4b191e12c457549bb34ce1370183bafd1083",
+    "question": "Is the keyboard on the left or right side of the guitar?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "169",
+    "row_index": 169,
+    "sample_id": "vstar:169",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_61594.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_5613.jpg",
+    "image_sha256": "9482ef5b7de421ece5d592df1b027001a31e8ccfc42aa7c470096f9948b9f230",
+    "question": "Is the dog on the left or right side of the crosswalk?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "170",
+    "row_index": 170,
+    "sample_id": "vstar:170",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_5613.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_40977.jpg",
+    "image_sha256": "4933e8cdce2e5a82b882754dcacf8574a832017b23a0bf863be00a6ecb19e1f3",
+    "question": "Is the vehicle on the left or right side of the blue umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "171",
+    "row_index": 171,
+    "sample_id": "vstar:171",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_40977.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_79958.jpg",
+    "image_sha256": "a4aef85d3979cc02737edcbc32c5b31d4d68d82b3fc2124a172100005f0bbee8",
+    "question": "Is the steel ladder on the left or right side of the wagon?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "172",
+    "row_index": 172,
+    "sample_id": "vstar:172",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_79958.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_5465.jpg",
+    "image_sha256": "66c53b754e8aecb020082e8b81416e7d9f4e01e236973d8827a355d8477565a0",
+    "question": "Is the red vehicle on the left or right side of the sculpture?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "173",
+    "row_index": 173,
+    "sample_id": "vstar:173",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_5465.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_77731.jpg",
+    "image_sha256": "bdd519a32601efebf4e028bc59864871b0875600e2be67c56b3a6dd0cd55c8fa",
+    "question": "Is the slide on the left or right side of the life buoy?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "174",
+    "row_index": 174,
+    "sample_id": "vstar:174",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_77731.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_29022.jpg",
+    "image_sha256": "78678463d38a919623d3858a8f056bcbe890d51b58d322e4dc62defdf4d8dcf4",
+    "question": "Is the green surfboard on the left or right side of the purple umbrella?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "175",
+    "row_index": 175,
+    "sample_id": "vstar:175",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_29022.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_71151.jpg",
+    "image_sha256": "eee1069d186cd6f2cb666c3fb8ab54b623ac9ad2bc9a04f299bcea7ac1800dd6",
+    "question": "Is the broom on the left or right side of the folded chair?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "176",
+    "row_index": 176,
+    "sample_id": "vstar:176",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_71151.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_49792.jpg",
+    "image_sha256": "4260c707662dfff059320af7d7e30d14ee8864ef908724e769cac4f4e7eba99a",
+    "question": "Is the soccer ball on the left or right side of the long bench?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "177",
+    "row_index": 177,
+    "sample_id": "vstar:177",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_49792.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_64257.jpg",
+    "image_sha256": "b1ed607f11f22db5e06098ef7ae02a99429ea4d7a687d6bf5b1c9f0ee65f656b",
+    "question": "Is the baby carriage on the left or right side of the cyclist?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "178",
+    "row_index": 178,
+    "sample_id": "vstar:178",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_64257.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_86732.jpg",
+    "image_sha256": "4f170930283c75eafb65efa7cf3b6531417d59a2dbfe69d82d2b8cbf96f0a508",
+    "question": "Is the bucket on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "179",
+    "row_index": 179,
+    "sample_id": "vstar:179",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_86732.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_34785.jpg",
+    "image_sha256": "26560e898003ef04f807bd997744a1b15b2cfd1235b15069206808d6ce38932f",
+    "question": "Is the telephone booth on the left or right side of the yellow van?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "180",
+    "row_index": 180,
+    "sample_id": "vstar:180",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_34785.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_46221.jpg",
+    "image_sha256": "8469681b55bf322b37a444dd8e7046403164cd00b3eae6edbc89716fa8bf7700",
+    "question": "Is the red balloon above or below the white balloon?\n(A) below\n(B) above\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "181",
+    "row_index": 181,
+    "sample_id": "vstar:181",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_46221.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_6531.jpg",
+    "image_sha256": "2a36683602e7acc1dbab8c79c37b31ad3e228e4ba3917845855bd784fe26ee34",
+    "question": "Which one is closer to the camera, the black vehicle or the silver vehicle?\n(A) black vehicle\n(B) silver vehicle\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "182",
+    "row_index": 182,
+    "sample_id": "vstar:182",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_6531.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_3222.jpg",
+    "image_sha256": "5d83a4c58c4c98705361570bc1e36d092f80c841c8b30296ce9e29e6bed71fa3",
+    "question": "Which one is closer to the camera, the water bottle or the vehicle?\n(A) water bottle\n(B) vehicle\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "183",
+    "row_index": 183,
+    "sample_id": "vstar:183",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_3222.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_33280.jpg",
+    "image_sha256": "9210728931a826428b0f17d2340f36418a5d64e0c1c88d5af9fd66b8412284c8",
+    "question": "Is the scooter on the left or right side of the cyclist?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "184",
+    "row_index": 184,
+    "sample_id": "vstar:184",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_33280.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_53377.jpg",
+    "image_sha256": "af1c0e611a5c633c40ccb3c8b29ffd304411ae0ffaff23ca88ac19bbaaa343b3",
+    "question": "Is the volleyball on the left or right side of the man with white cap?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "185",
+    "row_index": 185,
+    "sample_id": "vstar:185",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_53377.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_7621.jpg",
+    "image_sha256": "c221f27dfad9fe78a49ed2bce243dd6c380b2f73d23f6d56fab7903cef6cb5ac",
+    "question": "Is the blue mask on the left or right side of the black mask?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "186",
+    "row_index": 186,
+    "sample_id": "vstar:186",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_7621.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_42676.jpg",
+    "image_sha256": "01e03af84f9b982da1b68ec4b27c29f831d621115e9ffe47bab2da1f6877d872",
+    "question": "Is the street lamp on the left or right side of the blue van?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "187",
+    "row_index": 187,
+    "sample_id": "vstar:187",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_42676.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_40555.jpg",
+    "image_sha256": "8b0a1a03b1c64eab314d698d290e672461d7baa69b62bb3ef6ed0b2f78f09ad5",
+    "question": "Is the yellow umbrella on the left or right side of the pink umbrella?\n(A) left\n(B) right\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "188",
+    "row_index": 188,
+    "sample_id": "vstar:188",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_40555.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "B",
+    "answers": [
+      "B"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_57152.jpg",
+    "image_sha256": "c39ac6bbe1dd4bda1e3c52a2f93f0d3e29ed1a0b169af6041f55a25c9f614960",
+    "question": "Is the red suitcase on the left or right side of the red stool?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "189",
+    "row_index": 189,
+    "sample_id": "vstar:189",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_57152.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  },
+  {
+    "answer_label": "A",
+    "answers": [
+      "A"
+    ],
+    "category": "relative_position",
+    "dataset": "vstar",
+    "image_path": "/home/aidansa/Research/vlm-reasoning/output/frozen_replay_dry_20261025/images/relative_position/sa_78272.jpg",
+    "image_sha256": "7d55bc3a2505af812051bbb89ec9c8844287098242f639780af7ba6238a98c5c",
+    "question": "Is the white chair on the left or right side of the street?\n(A) right\n(B) left\nAnswer with the option's letter from the given choices directly.",
+    "question_id": "190",
+    "row_index": 190,
+    "sample_id": "vstar:190",
+    "source": "craigwu/vstar_bench",
+    "source_image": "relative_position/sa_78272.jpg",
+    "split": "test",
+    "stratum": "secondary"
+  }
+]

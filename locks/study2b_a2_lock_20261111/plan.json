@@ -1,0 +1,6779 @@
+{
+  "base_lock_digest": "446133aed1d414704948879a02c75445ba74201feedd404f7ce5092f3af26d73",
+  "caps": {
+    "gpu_hours": 20.0,
+    "planner_calls": 5121
+  },
+  "condition_order": {
+    "zoombench:0": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:1": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:10": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:100": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:101": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:102": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:103": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:104": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:105": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:106": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:107": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:108": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:109": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:11": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:110": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:111": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:112": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:113": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:114": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:115": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:116": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:117": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:118": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:119": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:12": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:120": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:121": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:122": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:123": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:124": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:125": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:126": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:127": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:128": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:129": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:13": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:130": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:131": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:132": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:133": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:134": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:135": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:136": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:137": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:138": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:139": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:14": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:140": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:141": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:142": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:143": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:144": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:145": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:146": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:147": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:148": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:149": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:15": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:150": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:151": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:152": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:153": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:154": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:155": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:156": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:157": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:158": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:159": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:16": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:160": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:161": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:162": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:163": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:164": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:165": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:166": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:167": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:168": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:169": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:17": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:170": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:171": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:172": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:173": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:174": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:175": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:176": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:177": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:178": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:179": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:18": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:180": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:181": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:182": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:183": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:184": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:185": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:186": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:187": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:188": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:189": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:19": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:190": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:191": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:192": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:193": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:194": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:195": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:196": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:197": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:198": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:199": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:2": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:20": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:200": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:201": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:202": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:203": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:204": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:205": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:206": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:207": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:208": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:209": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:21": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:210": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:211": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:212": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:213": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:214": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:215": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:216": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:217": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:218": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:219": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:22": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:220": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:221": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:222": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:223": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:224": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:225": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:226": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:227": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:228": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:229": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:23": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:230": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:231": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:232": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:233": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:234": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:235": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:236": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:237": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:238": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:239": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:24": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:240": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:241": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:242": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:243": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:244": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:245": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:246": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:247": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:248": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:249": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:25": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:250": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:251": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:252": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:253": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:254": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:255": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:256": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:257": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:258": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:259": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:26": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:260": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:261": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:262": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:263": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:264": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:265": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:266": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:267": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:268": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:269": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:27": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:270": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:271": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:272": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:273": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:274": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:275": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:276": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:277": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:278": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:279": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:28": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:280": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:281": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:282": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:283": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:284": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:285": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:286": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:287": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:288": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:289": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:29": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:290": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:291": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:292": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:293": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:294": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:295": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:296": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:297": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:298": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:299": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:3": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:30": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:300": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:301": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:302": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:303": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:304": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:305": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:306": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:307": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:308": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:309": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:31": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:310": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:311": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:312": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:313": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:314": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:315": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:316": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:317": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:318": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:319": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:32": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:320": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:321": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:322": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:323": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:324": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:325": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:326": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:327": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:328": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:329": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:33": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:330": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:331": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:332": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:333": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:334": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:335": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:336": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:337": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:338": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:339": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:34": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:340": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:341": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:342": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:343": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:344": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:345": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:346": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:347": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:348": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:349": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:35": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:350": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:351": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:352": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:353": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:354": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:355": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:356": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:357": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:358": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:359": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:36": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:360": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:361": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:362": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:363": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:364": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:365": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:366": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:367": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:368": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:369": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:37": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:370": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:371": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:372": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:373": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:374": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:375": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:376": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:377": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:378": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:379": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:38": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:380": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:381": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:382": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:383": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:384": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:385": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:386": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:387": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:388": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:389": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:39": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:390": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:391": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:392": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:393": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:394": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:395": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:396": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:397": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:398": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:399": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:4": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:40": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:400": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:401": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:402": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:403": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:404": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:405": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:406": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:407": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:408": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:409": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:41": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:410": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:411": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:412": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:413": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:414": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:415": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:416": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:417": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:418": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:419": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:42": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:420": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:421": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:422": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:423": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:424": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:425": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:426": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:427": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:428": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:429": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:43": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:430": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:431": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:432": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:433": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:434": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:435": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:436": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:437": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:438": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:439": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:44": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:440": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:441": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:442": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:443": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:444": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:445": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:446": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:447": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:448": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:449": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:45": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:450": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:451": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:452": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:453": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:454": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:455": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:456": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:457": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:458": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:459": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:46": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:460": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:461": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:462": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:463": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:464": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:465": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:466": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:467": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:468": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:469": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:47": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:470": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:471": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:472": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:473": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:474": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:475": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:476": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:478": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:479": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:48": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:480": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:481": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:482": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:483": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:484": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:485": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:486": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:487": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:488": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:489": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:49": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:490": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:491": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:492": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:493": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:494": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:495": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:496": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:497": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:498": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:499": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:5": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:50": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:500": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:501": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:502": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:503": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:504": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:505": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:506": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:507": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:508": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:509": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:51": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:510": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:511": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:512": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:513": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:514": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:515": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:516": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:517": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:518": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:519": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:52": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:520": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:521": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:522": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:523": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:524": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:525": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:526": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:527": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:528": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:529": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:53": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:530": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:531": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:532": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:533": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:534": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:535": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:536": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:537": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:538": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:539": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:54": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:540": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:541": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:542": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:543": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:544": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:545": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:546": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:547": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:548": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:549": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:55": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:550": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:551": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:552": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:553": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:554": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:555": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:556": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:557": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:558": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:559": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:56": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:560": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:561": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:562": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:563": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:564": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:565": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:566": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:567": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:568": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:569": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:57": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:570": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:571": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:572": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:573": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:574": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:575": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:576": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:577": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:578": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:579": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:58": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:580": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:581": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:582": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:583": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:584": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:585": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:586": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:587": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:588": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:589": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:59": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:590": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:591": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:592": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:593": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:594": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:595": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:596": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:597": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:598": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:599": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:6": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:60": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:600": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:601": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:602": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:603": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:604": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:605": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:606": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:607": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:608": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:609": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:61": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:610": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:611": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:612": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:613": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:614": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:615": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:616": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:617": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:618": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:619": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:62": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:620": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:621": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:622": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:623": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:624": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:625": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:626": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:627": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:628": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:629": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:63": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:630": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:631": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:632": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:633": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:634": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:635": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:636": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:637": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:638": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:639": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:64": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:640": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:641": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:642": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:643": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:644": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:645": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:646": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:647": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:648": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:649": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:65": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:650": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:651": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:652": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:653": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:654": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:655": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:656": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:657": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:658": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:659": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:66": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:660": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:661": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:662": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:663": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:664": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:665": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:666": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:667": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:668": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:669": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:67": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:670": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:671": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:672": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:673": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:674": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:675": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:676": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:677": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:678": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:679": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:68": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:680": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:681": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:682": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:683": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:684": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:685": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:686": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:687": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:688": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:689": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:69": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:690": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:691": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:692": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:693": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:694": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:695": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:696": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:697": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:698": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:699": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:7": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:70": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:700": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:701": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:702": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:703": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:704": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:705": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:706": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:707": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:708": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:709": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:71": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:710": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:711": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:712": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:713": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:714": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:715": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:716": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:717": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:718": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:719": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:72": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:720": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:721": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:722": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:723": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:724": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:725": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:726": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:727": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:728": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:729": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:73": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:730": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:731": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:732": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:733": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:734": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:735": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:736": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:737": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:738": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:739": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:74": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:740": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:741": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:742": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:743": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:744": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:745": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:746": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:747": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:748": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:749": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:75": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:750": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:751": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:752": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:753": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:754": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:755": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:756": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:757": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:758": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:759": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:76": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:760": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:761": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:762": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:763": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:764": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:765": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:766": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:767": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:768": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:769": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:77": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:770": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:771": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:772": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:773": [
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:774": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:775": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:776": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:777": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:778": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:779": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:78": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:780": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:781": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:782": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:783": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:784": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:785": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:786": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:787": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:788": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:789": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:79": [
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:790": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:791": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:792": [
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:793": [
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:794": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:795": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:796": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:797": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:798": [
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:799": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:8": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:80": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:800": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:801": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:802": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:803": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:804": [
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:805": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:806": [
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:807": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:808": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:809": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:81": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:810": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:811": [
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:812": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:813": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:814": [
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:815": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:816": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:817": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:818": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:819": [
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:82": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn"
+    ],
+    "zoombench:820": [
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:821": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:822": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:823": [
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:824": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:825": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:826": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:827": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:828": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:829": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:83": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:830": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:831": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:832": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:833": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:834": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:835": [
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:836": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:837": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:838": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:839": [
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only"
+    ],
+    "zoombench:84": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_only",
+      "direct_one_turn"
+    ],
+    "zoombench:840": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:841": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:842": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:843": [
+      "oracle_crop",
+      "scaffold_only",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:844": [
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:85": [
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:86": [
+      "oracle_crop_reasoning_text",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:87": [
+      "oracle_crop",
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn"
+    ],
+    "zoombench:88": [
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop"
+    ],
+    "zoombench:89": [
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:9": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:90": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:91": [
+      "oracle_crop_reasoning_text",
+      "direct_one_turn",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:92": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:93": [
+      "scaffold_only",
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop"
+    ],
+    "zoombench:94": [
+      "direct_one_turn",
+      "oracle_crop",
+      "scaffold_reasoning_text",
+      "oracle_crop_reasoning_text",
+      "scaffold_only"
+    ],
+    "zoombench:95": [
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_only"
+    ],
+    "zoombench:96": [
+      "oracle_crop",
+      "direct_one_turn",
+      "scaffold_reasoning_text",
+      "scaffold_only",
+      "oracle_crop_reasoning_text"
+    ],
+    "zoombench:97": [
+      "direct_one_turn",
+      "oracle_crop_reasoning_text",
+      "scaffold_only",
+      "oracle_crop",
+      "scaffold_reasoning_text"
+    ],
+    "zoombench:98": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ],
+    "zoombench:99": [
+      "scaffold_only",
+      "oracle_crop_reasoning_text",
+      "scaffold_reasoning_text",
+      "direct_one_turn",
+      "oracle_crop"
+    ]
+  },
+  "conditions": [
+    "direct_one_turn",
+    "scaffold_only",
+    "scaffold_reasoning_text",
+    "oracle_crop",
+    "oracle_crop_reasoning_text"
+  ],
+  "planner": "qwen38",
+  "prereg_sha256": "54a65a01e01902aba4cf1d837701e0c61d49bb9f59e5b28ac053d2e58c94fa76",
+  "sample_ids": [
+    "zoombench:0",
+    "zoombench:1",
+    "zoombench:2",
+    "zoombench:3",
+    "zoombench:4",
+    "zoombench:5",
+    "zoombench:6",
+    "zoombench:7",
+    "zoombench:8",
+    "zoombench:9",
+    "zoombench:10",
+    "zoombench:11",
+    "zoombench:12",
+    "zoombench:13",
+    "zoombench:14",
+    "zoombench:15",
+    "zoombench:16",
+    "zoombench:17",
+    "zoombench:18",
+    "zoombench:19",
+    "zoombench:20",
+    "zoombench:21",
+    "zoombench:22",
+    "zoombench:23",
+    "zoombench:24",
+    "zoombench:25",
+    "zoombench:26",
+    "zoombench:27",
+    "zoombench:28",
+    "zoombench:29",
+    "zoombench:30",
+    "zoombench:31",
+    "zoombench:32",
+    "zoombench:33",
+    "zoombench:34",
+    "zoombench:35",
+    "zoombench:36",
+    "zoombench:37",
+    "zoombench:38",
+    "zoombench:39",
+    "zoombench:40",
+    "zoombench:41",
+    "zoombench:42",
+    "zoombench:43",
+    "zoombench:44",
+    "zoombench:45",
+    "zoombench:46",
+    "zoombench:47",
+    "zoombench:48",
+    "zoombench:49",
+    "zoombench:50",
+    "zoombench:51",
+    "zoombench:52",
+    "zoombench:53",
+    "zoombench:54",
+    "zoombench:55",
+    "zoombench:56",
+    "zoombench:57",
+    "zoombench:58",
+    "zoombench:59",
+    "zoombench:60",
+    "zoombench:61",
+    "zoombench:62",
+    "zoombench:63",
+    "zoombench:64",
+    "zoombench:65",
+    "zoombench:66",
+    "zoombench:67",
+    "zoombench:68",
+    "zoombench:69",
+    "zoombench:70",
+    "zoombench:71",
+    "zoombench:72",
+    "zoombench:73",
+    "zoombench:74",
+    "zoombench:75",
+    "zoombench:76",
+    "zoombench:77",
+    "zoombench:78",
+    "zoombench:79",
+    "zoombench:80",
+    "zoombench:81",
+    "zoombench:82",
+    "zoombench:83",
+    "zoombench:84",
+    "zoombench:85",
+    "zoombench:86",
+    "zoombench:87",
+    "zoombench:88",
+    "zoombench:89",
+    "zoombench:90",
+    "zoombench:91",
+    "zoombench:92",
+    "zoombench:93",
+    "zoombench:94",
+    "zoombench:95",
+    "zoombench:96",
+    "zoombench:97",
+    "zoombench:98",
+    "zoombench:99",
+    "zoombench:100",
+    "zoombench:101",
+    "zoombench:102",
+    "zoombench:103",
+    "zoombench:104",
+    "zoombench:105",
+    "zoombench:106",
+    "zoombench:107",
+    "zoombench:108",
+    "zoombench:109",
+    "zoombench:110",
+    "zoombench:111",
+    "zoombench:112",
+    "zoombench:113",
+    "zoombench:114",
+    "zoombench:115",
+    "zoombench:116",
+    "zoombench:117",
+    "zoombench:118",
+    "zoombench:119",
+    "zoombench:120",
+    "zoombench:121",
+    "zoombench:122",
+    "zoombench:123",
+    "zoombench:124",
+    "zoombench:125",
+    "zoombench:126",
+    "zoombench:127",
+    "zoombench:128",
+    "zoombench:129",
+    "zoombench:130",
+    "zoombench:131",
+    "zoombench:132",
+    "zoombench:133",
+    "zoombench:134",
+    "zoombench:135",
+    "zoombench:136",
+    "zoombench:137",
+    "zoombench:138",
+    "zoombench:139",
+    "zoombench:140",
+    "zoombench:141",
+    "zoombench:142",
+    "zoombench:143",
+    "zoombench:144",
+    "zoombench:145",
+    "zoombench:146",
+    "zoombench:147",
+    "zoombench:148",
+    "zoombench:149",
+    "zoombench:150",
+    "zoombench:151",
+    "zoombench:152",
+    "zoombench:153",
+    "zoombench:154",
+    "zoombench:155",
+    "zoombench:156",
+    "zoombench:157",
+    "zoombench:158",
+    "zoombench:159",
+    "zoombench:160",
+    "zoombench:161",
+    "zoombench:162",
+    "zoombench:163",
+    "zoombench:164",
+    "zoombench:165",
+    "zoombench:166",
+    "zoombench:167",
+    "zoombench:168",
+    "zoombench:169",
+    "zoombench:170",
+    "zoombench:171",
+    "zoombench:172",
+    "zoombench:173",
+    "zoombench:174",
+    "zoombench:175",
+    "zoombench:176",
+    "zoombench:177",
+    "zoombench:178",
+    "zoombench:179",
+    "zoombench:180",
+    "zoombench:181",
+    "zoombench:182",
+    "zoombench:183",
+    "zoombench:184",
+    "zoombench:185",
+    "zoombench:186",
+    "zoombench:187",
+    "zoombench:188",
+    "zoombench:189",
+    "zoombench:190",
+    "zoombench:191",
+    "zoombench:192",
+    "zoombench:193",
+    "zoombench:194",
+    "zoombench:195",
+    "zoombench:196",
+    "zoombench:197",
+    "zoombench:198",
+    "zoombench:199",
+    "zoombench:200",
+    "zoombench:201",
+    "zoombench:202",
+    "zoombench:203",
+    "zoombench:204",
+    "zoombench:205",
+    "zoombench:206",
+    "zoombench:207",
+    "zoombench:208",
+    "zoombench:209",
+    "zoombench:210",
+    "zoombench:211",
+    "zoombench:212",
+    "zoombench:213",
+    "zoombench:214",
+    "zoombench:215",
+    "zoombench:216",
+    "zoombench:217",
+    "zoombench:218",
+    "zoombench:219",
+    "zoombench:220",
+    "zoombench:221",
+    "zoombench:222",
+    "zoombench:223",
+    "zoombench:224",
+    "zoombench:225",
+    "zoombench:226",
+    "zoombench:227",
+    "zoombench:228",
+    "zoombench:229",
+    "zoombench:230",
+    "zoombench:231",
+    "zoombench:232",
+    "zoombench:233",
+    "zoombench:234",
+    "zoombench:235",
+    "zoombench:236",
+    "zoombench:237",
+    "zoombench:238",
+    "zoombench:239",
+    "zoombench:240",
+    "zoombench:241",
+    "zoombench:242",
+    "zoombench:243",
+    "zoombench:244",
+    "zoombench:245",
+    "zoombench:246",
+    "zoombench:247",
+    "zoombench:248",
+    "zoombench:249",
+    "zoombench:250",
+    "zoombench:251",
+    "zoombench:252",
+    "zoombench:253",
+    "zoombench:254",
+    "zoombench:255",
+    "zoombench:256",
+    "zoombench:257",
+    "zoombench:258",
+    "zoombench:259",
+    "zoombench:260",
+    "zoombench:261",
+    "zoombench:262",
+    "zoombench:263",
+    "zoombench:264",
+    "zoombench:265",
+    "zoombench:266",
+    "zoombench:267",
+    "zoombench:268",
+    "zoombench:269",
+    "zoombench:270",
+    "zoombench:271",
+    "zoombench:272",
+    "zoombench:273",
+    "zoombench:274",
+    "zoombench:275",
+    "zoombench:276",
+    "zoombench:277",
+    "zoombench:278",
+    "zoombench:279",
+    "zoombench:280",
+    "zoombench:281",
+    "zoombench:282",
+    "zoombench:283",
+    "zoombench:284",
+    "zoombench:285",
+    "zoombench:286",
+    "zoombench:287",
+    "zoombench:288",
+    "zoombench:289",
+    "zoombench:290",
+    "zoombench:291",
+    "zoombench:292",
+    "zoombench:293",
+    "zoombench:294",
+    "zoombench:295",
+    "zoombench:296",
+    "zoombench:297",
+    "zoombench:298",
+    "zoombench:299",
+    "zoombench:300",
+    "zoombench:301",
+    "zoombench:302",
+    "zoombench:303",
+    "zoombench:304",
+    "zoombench:305",
+    "zoombench:306",
+    "zoombench:307",
+    "zoombench:308",
+    "zoombench:309",
+    "zoombench:310",
+    "zoombench:311",
+    "zoombench:312",
+    "zoombench:313",
+    "zoombench:314",
+    "zoombench:315",
+    "zoombench:316",
+    "zoombench:317",
+    "zoombench:318",
+    "zoombench:319",
+    "zoombench:320",
+    "zoombench:321",
+    "zoombench:322",
+    "zoombench:323",
+    "zoombench:324",
+    "zoombench:325",
+    "zoombench:326",
+    "zoombench:327",
+    "zoombench:328",
+    "zoombench:329",
+    "zoombench:330",
+    "zoombench:331",
+    "zoombench:332",
+    "zoombench:333",
+    "zoombench:334",
+    "zoombench:335",
+    "zoombench:336",
+    "zoombench:337",
+    "zoombench:338",
+    "zoombench:339",
+    "zoombench:340",
+    "zoombench:341",
+    "zoombench:342",
+    "zoombench:343",
+    "zoombench:344",
+    "zoombench:345",
+    "zoombench:346",
+    "zoombench:347",
+    "zoombench:348",
+    "zoombench:349",
+    "zoombench:350",
+    "zoombench:351",
+    "zoombench:352",
+    "zoombench:353",
+    "zoombench:354",
+    "zoombench:355",
+    "zoombench:356",
+    "zoombench:357",
+    "zoombench:358",
+    "zoombench:359",
+    "zoombench:360",
+    "zoombench:361",
+    "zoombench:362",
+    "zoombench:363",
+    "zoombench:364",
+    "zoombench:365",
+    "zoombench:366",
+    "zoombench:367",
+    "zoombench:368",
+    "zoombench:369",
+    "zoombench:370",
+    "zoombench:371",
+    "zoombench:372",
+    "zoombench:373",
+    "zoombench:374",
+    "zoombench:375",
+    "zoombench:376",
+    "zoombench:377",
+    "zoombench:378",
+    "zoombench:379",
+    "zoombench:380",
+    "zoombench:381",
+    "zoombench:382",
+    "zoombench:383",
+    "zoombench:384",
+    "zoombench:385",
+    "zoombench:386",
+    "zoombench:387",
+    "zoombench:388",
+    "zoombench:389",
+    "zoombench:390",
+    "zoombench:391",
+    "zoombench:392",
+    "zoombench:393",
+    "zoombench:394",
+    "zoombench:395",
+    "zoombench:396",
+    "zoombench:397",
+    "zoombench:398",
+    "zoombench:399",
+    "zoombench:400",
+    "zoombench:401",
+    "zoombench:402",
+    "zoombench:403",
+    "zoombench:404",
+    "zoombench:405",
+    "zoombench:406",
+    "zoombench:407",
+    "zoombench:408",
+    "zoombench:409",
+    "zoombench:410",
+    "zoombench:411",
+    "zoombench:412",
+    "zoombench:413",
+    "zoombench:414",
+    "zoombench:415",
+    "zoombench:416",
+    "zoombench:417",
+    "zoombench:418",
+    "zoombench:419",
+    "zoombench:420",
+    "zoombench:421",
+    "zoombench:422",
+    "zoombench:423",
+    "zoombench:424",
+    "zoombench:425",
+    "zoombench:426",
+    "zoombench:427",
+    "zoombench:428",
+    "zoombench:429",
+    "zoombench:430",
+    "zoombench:431",
+    "zoombench:432",
+    "zoombench:433",
+    "zoombench:434",
+    "zoombench:435",
+    "zoombench:436",
+    "zoombench:437",
+    "zoombench:438",
+    "zoombench:439",
+    "zoombench:440",
+    "zoombench:441",
+    "zoombench:442",
+    "zoombench:443",
+    "zoombench:444",
+    "zoombench:445",
+    "zoombench:446",
+    "zoombench:447",
+    "zoombench:448",
+    "zoombench:449",
+    "zoombench:450",
+    "zoombench:451",
+    "zoombench:452",
+    "zoombench:453",
+    "zoombench:454",
+    "zoombench:455",
+    "zoombench:456",
+    "zoombench:457",
+    "zoombench:458",
+    "zoombench:459",
+    "zoombench:460",
+    "zoombench:461",
+    "zoombench:462",
+    "zoombench:463",
+    "zoombench:464",
+    "zoombench:465",
+    "zoombench:466",
+    "zoombench:467",
+    "zoombench:468",
+    "zoombench:469",
+    "zoombench:470",
+    "zoombench:471",
+    "zoombench:472",
+    "zoombench:473",
+    "zoombench:474",
+    "zoombench:475",
+    "zoombench:476",
+    "zoombench:478",
+    "zoombench:479",
+    "zoombench:480",
+    "zoombench:481",
+    "zoombench:482",
+    "zoombench:483",
+    "zoombench:484",
+    "zoombench:485",
+    "zoombench:486",
+    "zoombench:487",
+    "zoombench:488",
+    "zoombench:489",
+    "zoombench:490",
+    "zoombench:491",
+    "zoombench:492",
+    "zoombench:493",
+    "zoombench:494",
+    "zoombench:495",
+    "zoombench:496",
+    "zoombench:497",
+    "zoombench:498",
+    "zoombench:499",
+    "zoombench:500",
+    "zoombench:501",
+    "zoombench:502",
+    "zoombench:503",
+    "zoombench:504",
+    "zoombench:505",
+    "zoombench:506",
+    "zoombench:507",
+    "zoombench:508",
+    "zoombench:509",
+    "zoombench:510",
+    "zoombench:511",
+    "zoombench:512",
+    "zoombench:513",
+    "zoombench:514",
+    "zoombench:515",
+    "zoombench:516",
+    "zoombench:517",
+    "zoombench:518",
+    "zoombench:519",
+    "zoombench:520",
+    "zoombench:521",
+    "zoombench:522",
+    "zoombench:523",
+    "zoombench:524",
+    "zoombench:525",
+    "zoombench:526",
+    "zoombench:527",
+    "zoombench:528",
+    "zoombench:529",
+    "zoombench:530",
+    "zoombench:531",
+    "zoombench:532",
+    "zoombench:533",
+    "zoombench:534",
+    "zoombench:535",
+    "zoombench:536",
+    "zoombench:537",
+    "zoombench:538",
+    "zoombench:539",
+    "zoombench:540",
+    "zoombench:541",
+    "zoombench:542",
+    "zoombench:543",
+    "zoombench:544",
+    "zoombench:545",
+    "zoombench:546",
+    "zoombench:547",
+    "zoombench:548",
+    "zoombench:549",
+    "zoombench:550",
+    "zoombench:551",
+    "zoombench:552",
+    "zoombench:553",
+    "zoombench:554",
+    "zoombench:555",
+    "zoombench:556",
+    "zoombench:557",
+    "zoombench:558",
+    "zoombench:559",
+    "zoombench:560",
+    "zoombench:561",
+    "zoombench:562",
+    "zoombench:563",
+    "zoombench:564",
+    "zoombench:565",
+    "zoombench:566",
+    "zoombench:567",
+    "zoombench:568",
+    "zoombench:569",
+    "zoombench:570",
+    "zoombench:571",
+    "zoombench:572",
+    "zoombench:573",
+    "zoombench:574",
+    "zoombench:575",
+    "zoombench:576",
+    "zoombench:577",
+    "zoombench:578",
+    "zoombench:579",
+    "zoombench:580",
+    "zoombench:581",
+    "zoombench:582",
+    "zoombench:583",
+    "zoombench:584",
+    "zoombench:585",
+    "zoombench:586",
+    "zoombench:587",
+    "zoombench:588",
+    "zoombench:589",
+    "zoombench:590",
+    "zoombench:591",
+    "zoombench:592",
+    "zoombench:593",
+    "zoombench:594",
+    "zoombench:595",
+    "zoombench:596",
+    "zoombench:597",
+    "zoombench:598",
+    "zoombench:599",
+    "zoombench:600",
+    "zoombench:601",
+    "zoombench:602",
+    "zoombench:603",
+    "zoombench:604",
+    "zoombench:605",
+    "zoombench:606",
+    "zoombench:607",
+    "zoombench:608",
+    "zoombench:609",
+    "zoombench:610",
+    "zoombench:611",
+    "zoombench:612",
+    "zoombench:613",
+    "zoombench:614",
+    "zoombench:615",
+    "zoombench:616",
+    "zoombench:617",
+    "zoombench:618",
+    "zoombench:619",
+    "zoombench:620",
+    "zoombench:621",
+    "zoombench:622",
+    "zoombench:623",
+    "zoombench:624",
+    "zoombench:625",
+    "zoombench:626",
+    "zoombench:627",
+    "zoombench:628",
+    "zoombench:629",
+    "zoombench:630",
+    "zoombench:631",
+    "zoombench:632",
+    "zoombench:633",
+    "zoombench:634",
+    "zoombench:635",
+    "zoombench:636",
+    "zoombench:637",
+    "zoombench:638",
+    "zoombench:639",
+    "zoombench:640",
+    "zoombench:641",
+    "zoombench:642",
+    "zoombench:643",
+    "zoombench:644",
+    "zoombench:645",
+    "zoombench:646",
+    "zoombench:647",
+    "zoombench:648",
+    "zoombench:649",
+    "zoombench:650",
+    "zoombench:651",
+    "zoombench:652",
+    "zoombench:653",
+    "zoombench:654",
+    "zoombench:655",
+    "zoombench:656",
+    "zoombench:657",
+    "zoombench:658",
+    "zoombench:659",
+    "zoombench:660",
+    "zoombench:661",
+    "zoombench:662",
+    "zoombench:663",
+    "zoombench:664",
+    "zoombench:665",
+    "zoombench:666",
+    "zoombench:667",
+    "zoombench:668",
+    "zoombench:669",
+    "zoombench:670",
+    "zoombench:671",
+    "zoombench:672",
+    "zoombench:673",
+    "zoombench:674",
+    "zoombench:675",
+    "zoombench:676",
+    "zoombench:677",
+    "zoombench:678",
+    "zoombench:679",
+    "zoombench:680",
+    "zoombench:681",
+    "zoombench:682",
+    "zoombench:683",
+    "zoombench:684",
+    "zoombench:685",
+    "zoombench:686",
+    "zoombench:687",
+    "zoombench:688",
+    "zoombench:689",
+    "zoombench:690",
+    "zoombench:691",
+    "zoombench:692",
+    "zoombench:693",
+    "zoombench:694",
+    "zoombench:695",
+    "zoombench:696",
+    "zoombench:697",
+    "zoombench:698",
+    "zoombench:699",
+    "zoombench:700",
+    "zoombench:701",
+    "zoombench:702",
+    "zoombench:703",
+    "zoombench:704",
+    "zoombench:705",
+    "zoombench:706",
+    "zoombench:707",
+    "zoombench:708",
+    "zoombench:709",
+    "zoombench:710",
+    "zoombench:711",
+    "zoombench:712",
+    "zoombench:713",
+    "zoombench:714",
+    "zoombench:715",
+    "zoombench:716",
+    "zoombench:717",
+    "zoombench:718",
+    "zoombench:719",
+    "zoombench:720",
+    "zoombench:721",
+    "zoombench:722",
+    "zoombench:723",
+    "zoombench:724",
+    "zoombench:725",
+    "zoombench:726",
+    "zoombench:727",
+    "zoombench:728",
+    "zoombench:729",
+    "zoombench:730",
+    "zoombench:731",
+    "zoombench:732",
+    "zoombench:733",
+    "zoombench:734",
+    "zoombench:735",
+    "zoombench:736",
+    "zoombench:737",
+    "zoombench:738",
+    "zoombench:739",
+    "zoombench:740",
+    "zoombench:741",
+    "zoombench:742",
+    "zoombench:743",
+    "zoombench:744",
+    "zoombench:745",
+    "zoombench:746",
+    "zoombench:747",
+    "zoombench:748",
+    "zoombench:749",
+    "zoombench:750",
+    "zoombench:751",
+    "zoombench:752",
+    "zoombench:753",
+    "zoombench:754",
+    "zoombench:755",
+    "zoombench:756",
+    "zoombench:757",
+    "zoombench:758",
+    "zoombench:759",
+    "zoombench:760",
+    "zoombench:761",
+    "zoombench:762",
+    "zoombench:763",
+    "zoombench:764",
+    "zoombench:765",
+    "zoombench:766",
+    "zoombench:767",
+    "zoombench:768",
+    "zoombench:769",
+    "zoombench:770",
+    "zoombench:771",
+    "zoombench:772",
+    "zoombench:773",
+    "zoombench:774",
+    "zoombench:775",
+    "zoombench:776",
+    "zoombench:777",
+    "zoombench:778",
+    "zoombench:779",
+    "zoombench:780",
+    "zoombench:781",
+    "zoombench:782",
+    "zoombench:783",
+    "zoombench:784",
+    "zoombench:785",
+    "zoombench:786",
+    "zoombench:787",
+    "zoombench:788",
+    "zoombench:789",
+    "zoombench:790",
+    "zoombench:791",
+    "zoombench:792",
+    "zoombench:793",
+    "zoombench:794",
+    "zoombench:795",
+    "zoombench:796",
+    "zoombench:797",
+    "zoombench:798",
+    "zoombench:799",
+    "zoombench:800",
+    "zoombench:801",
+    "zoombench:802",
+    "zoombench:803",
+    "zoombench:804",
+    "zoombench:805",
+    "zoombench:806",
+    "zoombench:807",
+    "zoombench:808",
+    "zoombench:809",
+    "zoombench:810",
+    "zoombench:811",
+    "zoombench:812",
+    "zoombench:813",
+    "zoombench:814",
+    "zoombench:815",
+    "zoombench:816",
+    "zoombench:817",
+    "zoombench:818",
+    "zoombench:819",
+    "zoombench:820",
+    "zoombench:821",
+    "zoombench:822",
+    "zoombench:823",
+    "zoombench:824",
+    "zoombench:825",
+    "zoombench:826",
+    "zoombench:827",
+    "zoombench:828",
+    "zoombench:829",
+    "zoombench:830",
+    "zoombench:831",
+    "zoombench:832",
+    "zoombench:833",
+    "zoombench:834",
+    "zoombench:835",
+    "zoombench:836",
+    "zoombench:837",
+    "zoombench:838",
+    "zoombench:839",
+    "zoombench:840",
+    "zoombench:841",
+    "zoombench:842",
+    "zoombench:843",
+    "zoombench:844"
+  ],
+  "schema": "aidan_vision.study2b_amendment_a2.v1",
+  "seeds": {
+    "order": 20261116
+  },
+  "smoke_ids": [
+    "zoombench:590"
+  ]
+}

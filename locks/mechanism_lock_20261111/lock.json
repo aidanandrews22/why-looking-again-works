@@ -1,0 +1,8 @@
+{
+  "evidence_sha256": "e50294cfc59b9fae7743eb5fe7d65bb5262b71158cf85ce29492e1d709bbe75a",
+  "image_inventory_sha256": "a5e89743abc5cab02fc58c2eb8fd796b1a0c6460e0e2167c0eca8c81d8e0e70e",
+  "manifest_sha256": "da554a6fe70104ca9f350aa632c353c0fb036a2ac7267202d06d7b4a3de68e43",
+  "model_calls_started": false,
+  "plan_sha256": "067e1551c2072aadcb267f9c9bfa5054a23926b7f327b449e3c8de58feda9924",
+  "study2_lock_digest": "19a510b3516fde5e7f3971f8ca2dab84570ce36d9e6208d735a8a1dccc0115f0"
+}

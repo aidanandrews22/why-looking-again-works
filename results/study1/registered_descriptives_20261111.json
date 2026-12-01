@@ -1,0 +1,164 @@
+{
+  "primary": {
+    "localization": {
+      "n": 85,
+      "failures": 0,
+      "latency_seconds": {
+        "q25": 5.747393508441746,
+        "median": 6.411312354030088,
+        "q75": 8.286325447494164,
+        "n": 85
+      },
+      "detector_calls": 85,
+      "answer_calls": 85
+    },
+    "selected_box_area_fraction": {
+      "q25": 0.0006017777777777777,
+      "median": 0.0013626666666666668,
+      "q75": 0.004006419139636531,
+      "n": 85
+    },
+    "shifted_box_area_fraction": {
+      "q25": 0.0006017777777777777,
+      "median": 0.0013626666666666668,
+      "q75": 0.004006419139636531,
+      "n": 85
+    },
+    "selected_shifted_iou": {
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "n": 85,
+      "max": 0.0
+    },
+    "selected_gt_iou": {
+      "q25": 0.002895193044565999,
+      "median": 0.2585979417714839,
+      "q75": 0.7756216798150404,
+      "n": 85,
+      "ge_0.5": 0.4,
+      "lt_0.1": 0.4
+    },
+    "shift_fallbacks": 0,
+    "answer_latency_seconds": {
+      "selected_crop_replay": {
+        "q25": 1.9243540755705908,
+        "median": 2.134172891965136,
+        "q75": 3.1832852934021503,
+        "n": 85
+      },
+      "full_image_replay": {
+        "q25": 2.1222468364285305,
+        "median": 3.315031696110964,
+        "q75": 5.5784593424759805,
+        "n": 85
+      },
+      "shifted_crop_replay": {
+        "q25": 3.3940375711536035,
+        "median": 5.214021811960265,
+        "q75": 8.003088846919127,
+        "n": 85
+      },
+      "black_crop_replay": {
+        "q25": 3.3607064645038918,
+        "median": 4.913761421106756,
+        "q75": 6.528774512000382,
+        "n": 85
+      },
+      "direct_one_turn": {
+        "q25": 2.3920506100403145,
+        "median": 4.394233889877796,
+        "q75": 12.75790545262862,
+        "n": 85
+      }
+    },
+    "answer_turns": {
+      "selected_crop_replay": 85,
+      "full_image_replay": 85,
+      "shifted_crop_replay": 85,
+      "black_crop_replay": 85,
+      "direct_one_turn": 85
+    }
+  },
+  "secondary": {
+    "localization": {
+      "n": 76,
+      "failures": 1,
+      "latency_seconds": {
+        "q25": 7.22898138104938,
+        "median": 9.32353931083344,
+        "q75": 15.254097152967006,
+        "n": 75
+      },
+      "detector_calls": 75,
+      "answer_calls": 75
+    },
+    "selected_box_area_fraction": {
+      "q25": 0.0006679379608441393,
+      "median": 0.0012562962962962964,
+      "q75": 0.007072888888888889,
+      "n": 75
+    },
+    "shifted_box_area_fraction": {
+      "q25": 0.0006679379608441393,
+      "median": 0.0012562962962962964,
+      "q75": 0.007072888888888889,
+      "n": 75
+    },
+    "selected_shifted_iou": {
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "n": 75,
+      "max": 0.0
+    },
+    "selected_gt_iou": {
+      "q25": 0.0,
+      "median": 0.0032710280373831778,
+      "q75": 0.694401738310477,
+      "n": 75,
+      "ge_0.5": 0.30666666666666664,
+      "lt_0.1": 0.5866666666666667
+    },
+    "shift_fallbacks": 0,
+    "answer_latency_seconds": {
+      "selected_crop_replay": {
+        "q25": 2.759654883062467,
+        "median": 4.373316735960543,
+        "q75": 7.965427891118452,
+        "n": 75
+      },
+      "full_image_replay": {
+        "q25": 2.7772359340451658,
+        "median": 4.647660315036774,
+        "q75": 10.707994579104707,
+        "n": 75
+      },
+      "shifted_crop_replay": {
+        "q25": 4.703832136001438,
+        "median": 8.72208620607853,
+        "q75": 13.437364422949031,
+        "n": 75
+      },
+      "black_crop_replay": {
+        "q25": 4.571610330836847,
+        "median": 7.295004826039076,
+        "q75": 12.6878757821396,
+        "n": 75
+      },
+      "direct_one_turn": {
+        "q25": 3.168764776957687,
+        "median": 4.433497112127952,
+        "q75": 11.361581288045272,
+        "n": 76
+      }
+    },
+    "answer_turns": {
+      "selected_crop_replay": 75,
+      "full_image_replay": 75,
+      "shifted_crop_replay": 75,
+      "black_crop_replay": 75,
+      "direct_one_turn": 76
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_comment": "Study 3 Part A arms (pre-registration-mechanism.md \u00a73, \u00a77, \u00a710). Caps from \u00a77. Gemma@1120 is served on port 1236 from output/models/gemma1120_hub (max_soft_tokens 1120).",
+  "arms": [
+    {
+      "history_from": "gemma",
+      "anchors": false,
+      "planner": {
+        "api": "chat_completions",
+        "base_url": "http://127.0.0.1:1234/v1",
+        "gpu_hours_cap": 40,
+        "max_tokens_field": "max_tokens",
+        "model": "gemma-4-31b-it",
+        "name": "gemma",
+        "reasoning_effort": "medium",
+        "server_audit": true,
+        "server_max_seq_len": 16384
+      }
+    },
+    {
+      "history_from": "gemma",
+      "anchors": true,
+      "vision_max_soft_tokens": 1120,
+      "planner": {
+        "api": "chat_completions",
+        "base_url": "http://127.0.0.1:1236/v1",
+        "gpu_hours_cap": 85,
+        "max_tokens_field": "max_tokens",
+        "model": "gemma-4-31b-it",
+        "name": "gemma1120",
+        "reasoning_effort": "medium",
+        "server_audit": true,
+        "server_max_seq_len": 16384
+      }
+    },
+    {
+      "history_from": "qwen38",
+      "anchors": false,
+      "planner": {
+        "api": "chat_completions",
+        "base_url": "http://127.0.0.1:1235/v1",
+        "gpu_hours_cap": 20,
+        "max_tokens_field": "max_tokens",
+        "model": "qwen3.8-27b",
+        "name": "qwen38",
+        "reasoning_effort": "medium",
+        "server_audit": true,
+        "server_max_seq_len": 32768
+      }
+    },
+    {
+      "history_from": "luna",
+      "anchors": false,
+      "planner": {
+        "api": "responses",
+        "api_key_env": "OPENAI_API_KEY",
+        "max_image_patches": 30000,
+        "max_tokens_field": "max_output_tokens",
+        "model": "gpt-6-luna",
+        "name": "luna",
+        "reasoning_effort": "medium",
+        "supports_temperature": false,
+        "usd_cap": 20,
+        "usd_per_mtok": {
+          "input": 0.1,
+          "output": 0.5
+        }
+      }
+    }
+  ]
+}
